@@ -208,3 +208,29 @@ a[aria-current="page"] .nav-filename {
     color: var(--bg-canvas);
     opacity: 0.8;
 }
+
+/* ========================================
+   07. MOBILE MENU — JavaScript
+======================================== */
+
+/*
+   Navigation remains visible without JavaScript.
+
+   main.js will add .js-enabled to the HTML
+   element when the navigation is initialized.
+*/
+
+.js-enabled .primary-navigation {
+    display: none;
+}
+
+.js-enabled .primary-navigation.is-open {
+    display: block;
+}
+
+/* Hide inactive controls without JavaScript */
+
+html:not(.js-enabled) #menu-toggle,
+html:not(.js-enabled) #theme-toggle {
+    display: none;
+}
