@@ -267,3 +267,69 @@ img, video {
     height: auto;
 }
 
+/* ======================
+   07. FORM ELEMENTS
+========================= */
+
+button, input, textarea, select {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+/* ===============================
+   08. REUSABLE BUTTON COMPONENT
+================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: var(--space-2);
+
+    min-height: var(--control-size);
+    padding: var(--space-3) var(--space-6);
+
+    border: var(--border-width) solid transparent;
+    border-radius: var(--radius-full);
+
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-heading);
+
+    text-align: center;
+    text-decoration: none;
+
+    transition: background-color var(--transition-normal), border-color var(--transition-normal), color var(--transition-normal);
+}
+
+.button-primary {
+    background-color: var(--ink-primary);
+    color: var(--bg-canvas);
+}
+
+.button-primary:hover {
+    background-color: var(--accent-primary);
+    color: var(--accent-on-primary);
+}
+
+.button-secondary {
+    background-color: var(--bg-surface);
+    color: var(--ink-primary);
+    border-color: var(--border-strong);
+}
+
+.button-secondary:hover {
+    background-color: var(--bg-subtle);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
