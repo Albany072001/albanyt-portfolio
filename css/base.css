@@ -187,3 +187,56 @@ body {
     line-height: var(--leading-normal);
 }
 
+/* ==========================
+   04. GLOBAL TYPOGRAPHY
+============================= */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--ink-primary);
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-heading);
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-size: var(--heading-1);
+    line-height: var(--leading-tight);
+    letter-spacing: -0.05em;
+}
+
+h2 {
+    font-size: var(--heading-2);
+    letter-spacing: -0.04em;
+}
+
+h3 {
+    font-size: var(--heading-3);
+    letter-spacing: -0.025em;
+}
+
+p {
+    color: var(--ink-secondary);
+    line-height: var(--leading-relaxed);
+    overflow-wrap: break-word;
+}
+
+strong {
+    font-weight: var(--weight-bold);
+    color: var(--ink-primary);
+}
+
+small {
+    font-size: var(--text-sm);
+}
+
+address {
+    font-style: normal;
+}
+
+.heading-accent {
+    color: var(--accent-primary);
+    font-family: var(--font-accent);
+    font-weight: var(--weight-regular);
+    font-style: italic;
+}
+
