@@ -26,17 +26,93 @@
   }
   </script>
 </head>
-    <body>
-    <header>
-        <nav aria-label="Main">...</nav>
+  <body class="page-layout">
+
+    <!-- HEADER SECTION -->
+    <header class="site-header">
+
+      <!-- Brand and header controls -->
+      <div class="header-container">
+
+        <!-- Brand identity -->
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">AT</span>
+
+          <div class="brand-identity">
+            <span class="brand-name">Albany Tafuro.</span>
+            <span class="brand-title">Front-End · UI/UX</span>
+          </div>
+        </a>
+
+        <!-- Header controls -->
+        <div class="header-controls">
+          <!-- Theme toggle -->
+          <button type="button" id="theme-toggle" class="control-button" aria-label="Dark mode" aria-pressed="false">
+            <img src="assets/icons/night.png" alt="Button for Dark mode">
+          </button>
+
+          <!-- Mobile menu toggle -->
+          <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <img src="assets/icons/menu.png" alt="Button for Menu">
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary navigation -->
+      <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
+
+        <ul>
+          <li>
+            <a href="index.html" aria-current="page">
+              <span class="nav-number" aria-hidden="true">01</span>
+              <span class="nav-name">Home</span>
+              <span class="nav-filename" aria-hidden="true">index.html</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="about.html">
+              <span class="nav-number" aria-hidden="true">02</span>
+              <span class="nav-name">About</span>
+              <span class="nav-filename" aria-hidden="true">about.html</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="skills.html">
+              <span class="nav-number" aria-hidden="true">03</span>
+              <span class="nav-name">Skills</span>
+              <span class="nav-filename" aria-hidden="true">skills.html</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="projects.html">
+              <span class="nav-number" aria-hidden="true">04</span>
+              <span class="nav-name">Projects</span>
+              <span class="nav-filename" aria-hidden="true">projects.html</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="resume.html">
+              <span class="nav-number" aria-hidden="true">05</span>
+              <span class="nav-name">Resume</span>
+              <span class="nav-filename" aria-hidden="true">resume.html</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html">
+              <span class="nav-number" aria-hidden="true">06</span>
+              <span class="nav-name">Contact</span>
+              <span class="nav-filename" aria-hidden="true">contact.html</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
     </header>
 
-    <main>
-        <h1>Home</h1>              <!-- item 1: exactly ONE h1 per page -->
-        <section>...</section>
-    </main>
 
-    <footer>...</footer>
-    <script src="js/main.js"></script>
-    </body>
+  </body>
 </html>
