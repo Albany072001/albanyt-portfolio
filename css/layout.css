@@ -56,3 +56,53 @@
     margin-inline: auto;
     padding-inline: var(--container-padding);
 }
+
+/* =====================
+   04. BRAND IDENTITY
+========================= */
+
+.brand {
+    grid-area: brand;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-width: 0;
+    color: var(--ink-primary);
+    text-decoration: none;
+}
+
+.brand-logo {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 2.25rem;
+    aspect-ratio: 1;
+    background-color: var(--ink-primary);
+    color: var(--bg-canvas);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+}
+
+.brand-identity {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    line-height: var(--leading-heading);
+}
+
+.brand-name {
+    color: var(--ink-primary);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-bold);
+    letter-spacing: -0.025em;
+}
+
+.brand-title {
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    overflow-wrap: anywhere;
+}
