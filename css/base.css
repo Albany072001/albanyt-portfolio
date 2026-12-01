@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ====================================
+   01. DESIGN TOKENS — LIGHT MODE
+======================================== */
+
+:root {
+
+    color-scheme: light;
+    
+    /* Background colors */
+    --bg-canvas: #FAF8F6;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F5EEF2;
+    --bg-elevated: #F8F4F6;
+
+    /* Text colors */
+    --ink-primary: #17161A;
+    --ink-secondary: #494550;
+    --ink-muted: #756E7D;
+
+    /* Accent colors */
+    --accent-primary: #7C2D5E;
+    --accent-on-primary: #FBF9FA;
+    --accent-primary-soft: rgba(124, 45, 94, 0.10);
+
+    --accent-signal: #8E336B;
+    --accent-signal-soft: rgba(142, 51, 107, 0.11);
+
+    /* Border colors */
+    --border-subtle: rgba(23, 22, 26, 0.11);
+    --border-strong: rgba(23, 22, 26, 0.24);
+
+    /* Shadow colors */
+    --shadow-card: rgba(34, 18, 28, 0.14);
+    --shadow-modal: rgba(15, 18, 22, 0.34);
+
+    /*Typography*/
+    --font-primary: "Plus Jakarta Sans", sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+    --font-accent: "Playfair Display", Georgia, serif;
+
+    /* Font sizes */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-md: 1.125rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 2rem;
+    --text-3xl: 2.75rem;
+
+    /* Fluid heading sizes */
+    --heading-1: clamp(2.25rem, 8vw, 5rem);
+    --heading-2: clamp(1.75rem, 4vw, 2.75rem);
+    --heading-3: clamp(1.25rem, 3vw, 1.5rem);
+
+    /* Font weights */
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+    --weight-extrabold: 800;
+
+    /* Line heights */
+    --leading-tight: 1.1;
+    --leading-heading: 1.2;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.7;
+
+    /*Spacing — 4px / 8px scale*/
+    --space-0: 0;
+    --space-1: 0.25rem;   /* 4px */
+    --space-2: 0.5rem;    /* 8px */
+    --space-3: 0.75rem;   /* 12px */
+    --space-4: 1rem;      /* 16px */
+    --space-5: 1.25rem;   /* 20px */
+    --space-6: 1.5rem;    /* 24px */
+    --space-8: 2rem;      /* 32px */
+    --space-10: 2.5rem;   /* 40px */
+    --space-12: 3rem;     /* 48px */
+    --space-16: 4rem;     /* 64px */
+    --space-20: 5rem;     /* 80px */
+    --space-24: 6rem;     /* 96px */
+
+    /* Borders and corners*/
+    --border-width: 1px;
+
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+    --radius-full: 9999px;
+
+    /*Elevation*/
+    --elevation-card: 0 20px 44px -24px var(--shadow-card);
+    --elevation-modal: 0 32px 80px -24px var(--shadow-modal);
+
+    /*Shared layout dimensions*/
+    --container-max-width: 1280px;
+    --container-padding: var(--space-3);
+    --section-padding: var(--space-20);
+    --grid-gap: var(--space-6);
+
+    --header-min-height: 5rem;
+    --control-size: 2.75rem;
+
+    /* Transitions*/
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 400ms ease;
+
+    /*Layering*/
+    --z-header: 100;
+    --z-overlay: 200;
+    --z-modal: 300;
+}
+
+/* ====================================
+   02. DESIGN TOKENS — DARK MODE
+======================================== */
+
+[data-theme="dark"] {
+    
+    color-scheme: dark;
+
+    /* Background colors */
+    --bg-canvas: #131116;
+    --bg-surface: #1B1820;
+    --bg-subtle: #26202C;
+    --bg-elevated: #201B26;
+
+    /* Text colors */
+    --ink-primary: #F6F2F5;
+    --ink-secondary: #B7AEBC;
+    --ink-muted: #887E8E;
+
+    /* Accent colors */
+    --accent-primary: #DF84BC;
+    --accent-on-primary: #1A1016;
+    --accent-primary-soft: rgba(223, 132, 188, 0.14);
+
+    --accent-signal: #E798C8;
+    --accent-signal-soft: rgba(231, 152, 200, 0.15);
+
+    /* Border colors */
+    --border-subtle: rgba(246, 242, 245, 0.11);
+    --border-strong: rgba(246, 242, 245, 0.24);
+
+    /* Shadow colors */
+    --shadow-card: rgba(0, 0, 0, 0.56);
+    --shadow-modal: rgba(0, 0, 0, 0.72);
+
+    --elevation-card:0 24px 52px -24px var(--shadow-card);
+    --elevation-modal:0 36px 90px -20px var(--shadow-modal);
+}
+
+/* =========================
+   03. GLOBAL RESET
+============================*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {
+    margin: 0;
+}
+
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-min-height) + var(--space-6));
+}
+
+body {
+    min-width: 0;
+
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+
+    font-family: var(--font-primary);
+    font-size: var(--text-base);
+    font-weight: var(--weight-regular);
+    line-height: var(--leading-normal);
+}
+
