@@ -240,3 +240,30 @@ address {
     font-style: italic;
 }
 
+/* =================
+   05. LINKS
+====================*/
+
+a {
+    color: var(--accent-primary);
+    text-underline-offset: 0.2em;
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--ink-primary);
+}
+
+/* =======================
+   06. MEDIA ELEMENTS
+========================== */
+
+img, picture, video, canvas {
+    display: block;
+    max-width: 100%;
+}
+
+img, video {
+    height: auto;
+}
+
