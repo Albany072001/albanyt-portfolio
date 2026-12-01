@@ -106,3 +106,44 @@
     font-size: var(--text-xs);
     overflow-wrap: anywhere;
 }
+
+/* ========================
+   05. HEADER CONTROLS
+=========================== */
+
+.header-controls {
+    grid-area: controls;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: var(--space-2);
+}
+
+.control-button {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: var(--control-size);
+    height: var(--control-size);
+    padding: var(--space-3);
+    background-color: var(--bg-surface);
+    color: var(--ink-primary);
+    border: var(--border-width) solid var(--border-subtle);
+    border-radius: var(--radius-full);
+    transition: background-color var(--transition-normal), border-color var(--transition-normal);
+}
+
+.control-button:hover {
+    background-color: var(--bg-subtle);
+    border-color: var(--border-strong);
+}
+
+.control-button img {
+    width: 1rem;
+    height: 1rem;
+    object-fit: contain;
+}
+
+[data-theme="dark"] .control-button img {
+    filter: brightness(0) invert(1);
+}
