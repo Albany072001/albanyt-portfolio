@@ -2,6 +2,6 @@
 > Front-end developer, UI/UX Designer & student at Broward College. Builds accessible web apps; competes in hackathons, designs web apps.
 
 ## Pages
-- [About](https://github.com/Albany072001): background, education, career timeline
-- [Projects](hhttps://github.com/Albany072001?tab=repositories): class, personal and hackathon projects
-- [Resume](https://albany072001.github.io/assets/resume.pdf)
+- [About](https://albany072001.github.io/albanyt-portfolio/about.html): background, education, career timeline
+- [Projects](https://albany072001.github.io/albanyt-portfolio/projects.html): class, personal and hackathon projects
+- [Resume](https://albany072001.github.io/albanyt-portfolio/resume.html)
