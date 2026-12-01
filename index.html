@@ -1,31 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">                                  
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Albany Tafuro</title>          
-  <meta name="description" content="Introduction to Albany Tafuro, a front-end developer and UI/UX designer."> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Albany Tafuro</title>
+    <meta name="description" content="Introduction to Albany Tafuro, a front-end developer and UI/UX designer.">
 
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/pages/index.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/index.css">
 
-  <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Albany Tafuro",
-    "jobTitle": "Front-end developer & UI/UX Designer",
-    "url": "https://albany072001.github.io/albanyt-portfolio/index.html",
-    "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
-    "sameAs": [
-      "https://github.com/albany072001",
-      "https://www.linkedin.com/in/albany-tafuro-33b622220/"
-    ]
-  }
-  </script>
-</head>
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Albany Tafuro",
+        "jobTitle": "Front-end developer & UI/UX Designer",
+        "url": "https://albany072001.github.io/albanyt-portfolio/index.html",
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
+        "sameAs": [
+          "https://github.com/albany072001",
+          "https://www.linkedin.com/in/albany-tafuro-33b622220/"
+        ]
+      }
+    </script>
+  </head>
   <body class="page-layout">
 
     <!-- HEADER SECTION -->
@@ -190,6 +190,268 @@
         </dl>
       </section>
 
- 
+      <!-- FEATURED PROJECTS SECTION -->
+      <section id="featured-projects-section" aria-labelledby="featured-projects-heading">
+
+        <!-- Section introduction -->
+        <header class="section-header">
+          <p class="section-label">
+            Spotlight Work · 02 of 04 Builds
+          </p>
+
+          <h2 id="featured-projects-heading" class="section-heading">
+            Recent Highlights
+          </h2>
+
+          <a href="projects.html" class="section-link">
+            See All 4 Projects (Dashboards &amp; Hackathons)
+            <span aria-hidden="true">→</span>
+          </a>
+        </header>
+
+        <!-- Featured project grid -->
+        <div class="project-grid">
+
+          <!-- Project 01: CSS Zen Garden -->
+          <article class="project-card">
+
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img class="project-image" src="assets/img/projects/zen-garden.jpg" alt="Laptop displaying the illustrated CSS Zen Garden website"
+                loading="lazy">
+              <span class="project-badge">
+                01 · CSS &amp; Illustration
+              </span>
+            </div>
+
+            <!-- Project information -->
+            <div class="project-content">
+
+              <div class="project-meta">
+                <p>CSS Zen Garden · Illustrated Three-Chapter Scroll Story</p>
+                <time datetime="2026">2026</time>
+              </div>
+
+              <h3 class="project-title">
+                The Same House, A New Look
+              </h3>
+
+              <p class="project-description">
+                Restyled the unchanged CSS Zen Garden HTML into
+                an illustrated three-chapter storybook driven
+                purely by CSS scroll timelines and hand-drawn
+                layered SVGs — with zero JavaScript.
+              </p>
+
+              <!-- Technologies -->
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>SVG</li>
+              </ul>
+
+              <!-- Project links -->
+              <div class="project-actions">
+                <a href="projects.html#zen-garden">
+                  View Project
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Panacean Med Spa -->
+          <article class="project-card">
+
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img class="project-image" src="assets/img/projects/panacean-med-spa.jpg" alt="Desktop and tablet mockups of the Panacean Med Spa redesign"
+                loading="lazy">
+              <span class="project-badge">
+                02 · UI/UX &amp; React
+              </span>
+            </div>
+
+            <!-- Project information -->
+            <div class="project-content">
+              <div class="project-meta">
+                <p>Website Redesign · End-to-End Design to Build</p>
+                <time datetime="2026">2026</time>
+              </div>
+
+              <h3 class="project-title">
+                Panacean Med Spa
+              </h3>
+
+              <p class="project-description">
+                Partnered directly with the business owner to
+                redesign and ship a modern clinical med-spa
+                web experience — moving from iterative Figma
+                wireframes to a responsive React, Vite, and
+                Tailwind CSS build.
+              </p>
+
+              <!-- Technologies -->
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>Figma</li>
+                <li>React</li>
+                <li>Vite</li>
+                <li>Tailwind CSS</li>
+              </ul>
+
+              <!-- Project links -->
+              <div class="project-actions">
+                <a href="projects.html#panacean-med-spa">
+                  View Project
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPLORE PORTFOLIO SECTION -->
+      <section id="explore-section" aria-labelledby="explore-heading">
+
+        <!-- Section introduction -->
+        <header class="section-header">
+          <p class="section-label">
+            Inside This Portfolio
+          </p>
+
+          <h2 id="explore-heading" class="section-heading">
+            Explore Without Repetition
+          </h2>
+        </header>
+
+        <!-- Portfolio navigation cards -->
+        <div class="explore-grid">
+
+          <!-- About page -->
+          <article class="explore-card">
+            <p class="explore-label">Page 02</p>
+            <h3 class="explore-title">
+              Background &amp; Beyond the Editor
+            </h3>
+
+            <p class="explore-description">
+              My design-to-code philosophy, DEF CON 34
+              cybersecurity and hardware workshops,
+              and milestone timeline.
+            </p>
+
+            <a href="about.html" class="explore-link">
+              Read My Story
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Skills page -->
+          <article class="explore-card">
+
+            <p class="explore-label">Page 03</p>
+
+            <h3 class="explore-title">
+              Interactive Technical Toolkit
+            </h3>
+
+            <p class="explore-description">
+              Explore my day-to-day tools across Figma,
+              WCAG accessibility, React/Next.js,
+              HTML/CSS/SVG, and PHP/MySQL.
+            </p>
+
+            <a href="skills.html" class="explore-link">
+              Inspect Toolkit
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Contact page -->
+          <article class="explore-card">
+
+            <p class="explore-label">Page 06</p>
+
+            <h3 class="explore-title">
+              Recruiter Q&amp;A &amp; Direct Contact
+            </h3>
+
+            <p class="explore-description">
+              Answers to common questions on internship
+              availability, bilingual collaboration,
+              and workflow — plus direct contact information.
+            </p>
+
+            <a href="contact.html" class="explore-link">
+              View Q&amp;A &amp; Connect
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Footer brand and contact information -->
+        <div class="footer-identity">
+          <a href="index.html" class="brand">
+            <span class="brand-logo" aria-hidden="true">AT</span>
+
+            <div class="brand-identity">
+              <span class="brand-name">Albany Tafuro.</span>
+              <span class="brand-title">Coral Springs, FL</span>
+            </div>
+          </a>
+
+          <address class="footer-contact">
+            <a href="mailto:Albany.tafuro@gmail.com">
+              Albany.tafuro@gmail.com
+            </a>
+          </address>
+        </div>
+
+        <!-- Footer navigation -->
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Additional links -->
+        <ul class="footer-resources">
+          <li>
+            <a href="https://github.com/Albany072001">
+              GitHub
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="assets/documents/resume.pdf" download>
+              Resume PDF
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+          <small>
+            &copy; 2026 Albany Tafuro. All rights reserved.
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
   </body>
 </html>
