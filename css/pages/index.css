@@ -1,0 +1,148 @@
+/* ========================================
+   GRID 1 — HERO SECTION
+======================================== */
+
+.grid-1 {
+    grid-area: grid-1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-10);
+    width: 100%;
+    margin: 0;
+    padding: var(--section-padding) var(--container-padding);
+    background-color: var(--bg-canvas);
+}
+
+/* Hero introduction */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+/* Professional title */
+
+.intro-paragraph {
+    color: var(--accent-primary);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Main heading */
+
+.intro-heading {
+    line-height: var(--leading-tight);
+}
+
+/* Introduction description */
+
+.intro-description {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+}
+
+/* Professional headshot */
+
+.hero-headshot {
+    display: none;
+    width: 120px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: 50% 20%;
+    border-radius: var(--radius-full);
+    border: 3px solid var(--accent-primary-soft);
+}
+
+/* Hero action links */
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+}
+
+/* Professional summary grid */
+
+.hero-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    margin: 0;
+    padding: 0;
+    background-color: var(--border-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+/* Individual summary cards */
+
+.summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-5);
+    background-color: var(--bg-surface);
+}
+
+/* Summary labels */
+
+.summary-label {
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: var(--space-2);
+}
+
+/* Summary titles */
+
+.summary-title {
+    color: var(--ink-primary);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-heading);
+    letter-spacing: -0.04em;
+}
+
+/* Summary descriptions */
+
+.summary-description {
+    color: var(--ink-secondary);
+    font-size: var(--text-xs);
+    line-height: var(--leading-normal);
+}
+
+/* ========================================
+   GRID 2 —
+======================================== */
+
+.grid-2 {
+    grid-area: grid-1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-10);
+    width: 100%;
+    margin: 0;
+    padding: var(--section-padding) var(--container-padding);
+    background-color: var(--bg-canvas);
+}
+
+.section-header {
+    width: 100%;
+    padding-bottom: var(--space-6);
+    border-bottom: var(--border-width) solid var(--border-subtle);
+}
+
+.project-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
