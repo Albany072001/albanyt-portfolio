@@ -53,3 +53,70 @@
     font-weight: var(--weight-medium);
 }
 
+/* =========================
+   GRID 2 — VALUES SECTION
+    ============================ */
+
+.about-layout > .grid-2 {
+    grid-area: grid-2;
+    background-color: var(--bg-elevated);
+    border-top: var(--border-width) solid var(--border-subtle);
+}
+
+.about-layout .section-header {
+    margin-bottom: 0;
+}
+
+/* Homepage explore cards — copied from index.css */
+
+.explore-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-5);
+}
+
+.explore-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    padding: 32px 28px;
+    box-sizing: border-box;
+}
+
+.explore-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent-primary);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    margin: 0 0 16px;
+    padding: 0;
+}
+
+.explore-title {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 12px;
+    padding: 0;
+}
+
+.explore-description {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 24px;
+    padding: 0;
+}
+
+/* Values cards have no action link. */
+.value-card .explore-description {
+    margin-bottom: 0;
+}
+
+.value-card {
+    min-width: 0;
+}
