@@ -167,3 +167,55 @@ const skillTemplate = document.getElementById(
 const status = document.getElementById(
   "toolkit-status"
 );
+
+/* ===============================
+   03. CREATE INDIVIDUAL SKILL
+================================== */
+
+function createSkill(skill) {
+
+  // Clone the reusable HTML skill template //
+  const fragment = skillTemplate.content.cloneNode(true);
+
+  // Populate skill information //
+  fragment.querySelector(".toolkit-skill-name")
+    .textContent = skill.name;
+
+  fragment.querySelector(".toolkit-skill-label")
+    .textContent = skill.label;
+
+  fragment.querySelector(".toolkit-skill-description")
+    .textContent = skill.description;
+
+  // Reference the proficiency meter //
+  const meter = fragment.querySelector(
+    ".toolkit-skill-meter"
+  );
+
+  const fill = fragment.querySelector(
+    ".toolkit-skill-meter-fill"
+  );
+
+  // Keep proficiency values within the valid range //
+  const level = Math.min(100, Math.max(0, skill.level));
+
+  // Update accessibility attributes //
+  meter.setAttribute("aria-label", skill.name);
+  meter.setAttribute("aria-valuemin", "0");
+  meter.setAttribute("aria-valuemax", "100");
+  meter.setAttribute("aria-valuenow", String(level));
+
+  meter.setAttribute(
+    "aria-valuetext",
+    `${level} out of 100 — ${skill.label}`
+  );
+
+  // Pass the proficiency value to CSS //
+  fill.style.setProperty(
+    "--skill-level",
+    `${level}%`
+  );
+
+  return fragment;
+}
+
