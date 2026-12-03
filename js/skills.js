@@ -199,7 +199,7 @@ function createSkill(skill) {
   // Keep proficiency values within the valid range //
   const level = Math.min(100, Math.max(0, skill.level));
 
-  // Update accessibility attributes //
+  // Update accessibility attributes
   meter.setAttribute("aria-label", skill.name);
   meter.setAttribute("aria-valuemin", "0");
   meter.setAttribute("aria-valuemax", "100");
@@ -215,6 +215,51 @@ function createSkill(skill) {
     "--skill-level",
     `${level}%`
   );
+
+  return fragment;
+}
+
+/* ===============================
+   04. CREATE TOOLKIT CARD
+================================== */
+
+function createCard(group, index) {
+
+  // Clone the reusable HTML card template
+  const fragment = cardTemplate.content.cloneNode(true);
+
+  const card = fragment.querySelector(".toolkit-card");
+
+  // Assign a unique ID and category
+  card.id = `toolkit-${group.category}`;
+
+  card.dataset.category = group.category;
+
+  // Stagger the card entrance animation
+  card.style.setProperty(
+    "--card-delay",
+    `${index * 80}ms`
+  );
+
+  // Populate card header
+  fragment.querySelector(".toolkit-card-number")
+    .textContent = `TOOLKIT ${group.number}`;
+
+  fragment.querySelector(".toolkit-card-title")
+    .textContent = group.title;
+
+  fragment.querySelector(".toolkit-card-technologies")
+    .textContent = group.technologies.join(" · ");
+
+  // Reference the skill list
+  const list = fragment.querySelector(
+    ".toolkit-skill-list"
+  );
+
+  // Generate and append individual skills
+  group.skills.forEach(skill => {
+    list.append(createSkill(skill));
+  });
 
   return fragment;
 }
