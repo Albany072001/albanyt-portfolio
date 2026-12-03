@@ -403,4 +403,67 @@
     line-height: 1.5;
 }
 
+/* ====================
+   TABLET — 768px+
+======================== */
 
+@media (min-width: 768px) {
+    .about-layout > .grid-1,
+    .about-layout > .grid-2,
+    .about-layout > .grid-3 {
+        padding-inline: max(var(--space-8), calc((100% - 76.25rem) / 2));
+    }
+
+    .intro-heading {
+        font-size: clamp(3rem, 6vw, 5.75rem);
+    }
+
+    .explore-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--grid-gap);
+        align-items: stretch;
+    }
+}
+
+/* =====================
+   DESKTOP — 1024px+
+=========================*/
+
+@media (min-width: 1024px) {
+    .intro-heading {
+        line-height: 1;
+    }
+
+    .about-introduction {
+        font-size: var(--text-md);
+    }
+
+    .about-introduction .about-lead {
+        font-size: var(--text-lg);
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: var(--space-6);
+    }
+
+    .project-content {
+        padding: var(--space-6);
+    }
+}
+
+/* =================================
+   ACCESSIBILITY — REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .timeline-filter {
+        transition: none;
+    }
+
+    .project-card:hover {
+        transform: none;
+    }
+}
