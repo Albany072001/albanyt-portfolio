@@ -284,3 +284,31 @@ function animateSkillMeters() {
 
   });
 }
+
+/* ==============================
+   06. UPDATE ACTIVE CATEGORY
+=================================*/
+
+function updateActiveFilter(category) {
+
+  const buttons = filters.querySelectorAll(
+    ".toolkit-filter"
+  );
+
+  buttons.forEach(button => {
+
+    // Determine whether this button is selected
+    const active = button.dataset.category === category;
+
+    // Update its visual state
+    button.classList.toggle("is-active", active);
+
+    // Update its accessibility state
+    button.setAttribute(
+      "aria-pressed",
+      String(active)
+    );
+
+  });
+}
+
