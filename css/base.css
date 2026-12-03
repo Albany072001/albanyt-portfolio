@@ -333,7 +333,6 @@ button:disabled {
     color: var(--accent-primary);
 }
 
-
 /* =====================
    09. ACCESSIBILITY
 ======================== */
@@ -368,9 +367,27 @@ button:disabled {
     border: 0;
 }
 
-/* =======================
+/* ==========================
+   RESPONSIVE DESIGN TOKENS
+============================= */
+
+:root {
+    --container-max-width: 1440px;
+
+    --container-padding: var(--space-4);
+    --section-padding: var(--space-12);
+    --grid-gap: var(--space-4);
+
+    --grid-columns: 1;
+
+    /* Fluid typography */
+    --heading-display: clamp(2.5rem, 5vw, 5rem);
+    --heading-section: clamp(2rem, 3.5vw, 3.5rem);
+}
+
+/* ==========================
    10. TABLET — 768px+
-========================== */
+============================= */
 
 @media (min-width: 768px) {
 
@@ -378,36 +395,31 @@ button:disabled {
         --container-padding: var(--space-8);
         --section-padding: var(--space-24);
         --grid-gap: var(--space-8);
+
+        --grid-columns: 2;
     }
 }
 
 /* ==========================
    11. DESKTOP — 1024px+
-============================ */
+============================= */
 
 @media (min-width: 1024px) {
 
     :root {
         --container-padding: var(--space-12);
+
+        --grid-columns: 3;
     }
 }
 
-/* ======================
-   12. REDUCED MOTION
-========================== */
+/* ==========================
+   12. LARGE DESKTOP — 1440px+
+============================= */
 
-@media (prefers-reduced-motion: reduce) {
+@media (min-width: 1440px) {
 
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
+    :root {
+        --container-padding: var(--space-16);
     }
 }
