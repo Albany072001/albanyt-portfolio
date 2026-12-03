@@ -312,3 +312,19 @@ function updateActiveFilter(category) {
   });
 }
 
+/* =============================
+   07. FILTER TOOLKIT DATA
+================================= */
+
+function filterToolkit(category) {
+
+  // Return every toolkit category
+  if (category === "all") {
+    return toolkitData;
+  }
+
+  // Return only the selected category
+  return toolkitData.filter(
+    group => group.category === category
+  );
+}
