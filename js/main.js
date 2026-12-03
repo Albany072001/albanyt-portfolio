@@ -1,6 +1,6 @@
-/* =========================
-   01. MOBILE NAVIGATION
-=============================*/
+/* ============================
+   01. MOBILE NAVIGATION BUTTON
+================================ */
 
 const menuToggle = document.getElementById("menu-toggle"); // Locates elements from DOM //
 const primaryNavigation = document.getElementById("primary-navigation"); // Locates elements from DOM //
