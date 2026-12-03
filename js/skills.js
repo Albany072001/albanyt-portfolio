@@ -144,3 +144,26 @@ const toolkitData = [
   }
 ];
 
+/* =====================
+   02. DOM REFERENCES
+========================*/
+
+const container = document.getElementById(
+  "toolkit-cards"
+);
+
+const filters = document.getElementById(
+  "toolkit-filters"
+);
+
+const cardTemplate = document.getElementById(
+  "toolkit-card-template"
+);
+
+const skillTemplate = document.getElementById(
+  "toolkit-skill-template"
+);
+
+const status = document.getElementById(
+  "toolkit-status"
+);
