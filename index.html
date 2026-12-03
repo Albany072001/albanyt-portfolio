@@ -55,56 +55,57 @@
           <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
             <img src="assets/icons/menu.png" alt="Button for Menu">
           </button>
+          <a href="contact.html" class="button button-primary header-contact">Get in Touch</a>
         </div>
+
+        <!-- Primary navigation -->
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
+
+          <ul>
+            <li>
+              <a href="index.html" aria-current="page">
+                <span class="nav-number" aria-hidden="true">01</span>
+                <span class="nav-name">Home</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="about.html">
+                <span class="nav-number" aria-hidden="true">02</span>
+                <span class="nav-name">About</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="skills.html">
+                <span class="nav-number" aria-hidden="true">03</span>
+                <span class="nav-name">Skills</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="projects.html">
+                <span class="nav-number" aria-hidden="true">04</span>
+                <span class="nav-name">Projects</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="resume.html">
+                <span class="nav-number" aria-hidden="true">05</span>
+                <span class="nav-name">Resume</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="contact.html">
+                <span class="nav-number" aria-hidden="true">06</span>
+                <span class="nav-name">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
       </div>
-
-      <!-- Primary navigation -->
-      <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
-
-        <ul>
-          <li>
-            <a href="index.html" aria-current="page">
-              <span class="nav-number" aria-hidden="true">01</span>
-              <span class="nav-name">Home</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="about.html">
-              <span class="nav-number" aria-hidden="true">02</span>
-              <span class="nav-name">About</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="skills.html">
-              <span class="nav-number" aria-hidden="true">03</span>
-              <span class="nav-name">Skills</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="projects.html">
-              <span class="nav-number" aria-hidden="true">04</span>
-              <span class="nav-name">Projects</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="resume.html">
-              <span class="nav-number" aria-hidden="true">05</span>
-              <span class="nav-name">Resume</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="contact.html">
-              <span class="nav-number" aria-hidden="true">06</span>
-              <span class="nav-name">Contact</span>
-            </a>
-          </li>
-        </ul>
-      </nav>
     </header>
 
     <!-- MAIN CONTENT -->
@@ -170,7 +171,7 @@
             <dt class="summary-label">Focus</dt>
             <dd class="summary-title">Design to Build</dd>
             <dd class="summary-description">
-              Figma · WCAG to React &amp; CSS
+              Figma · WCAG to HTML, JS, &amp; CSS
             </dd>
           </div>
 
@@ -211,7 +212,7 @@
 
             <!-- Project image -->
             <div class="project-image-container">
-              <img class="project-image" src="assets/img/projects/zen-garden.jpg" alt="Laptop displaying the illustrated CSS Zen Garden website"
+              <img class="project-image" src="assets/img/zen-garden.png" alt="Laptop displaying the illustrated CSS Zen Garden website"
                 loading="lazy">
               <span class="project-badge">
                 01 · CSS &amp; Illustration
@@ -237,19 +238,22 @@
                 layered SVGs — with zero JavaScript.
               </p>
 
-              <!-- Technologies -->
-              <ul class="project-tags" aria-label="Technologies used">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>SVG</li>
-              </ul>
+              <div class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>SVG</li>
+                  <li>CSS Scroll Timelines</li>
+                </ul>
 
-              <!-- Project links -->
-              <div class="project-actions">
-                <a href="projects.html#zen-garden">
-                  View Project
-                  <span aria-hidden="true">→</span>
-                </a>
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="projects.html#zen-garden">
+                    View Project
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
             </div>
           </article>
@@ -259,17 +263,17 @@
 
             <!-- Project image -->
             <div class="project-image-container">
-              <img class="project-image" src="assets/img/projects/panacean-med-spa.jpg" alt="Desktop and tablet mockups of the Panacean Med Spa redesign"
+              <img class="project-image" src="assets/img/panacean-med-spa.png" alt="Desktop and tablet mockups of the Panacean Med Spa redesign"
                 loading="lazy">
               <span class="project-badge">
-                02 · UI/UX &amp; React
+                02 · UI/UX &amp; Django
               </span>
             </div>
 
             <!-- Project information -->
             <div class="project-content">
               <div class="project-meta">
-                <p>Website Redesign · End-to-End Design to Build</p>
+                <p>Website Redesign Prototype · End-to-End Design to Build</p>
                 <time datetime="2026">2026</time>
               </div>
 
@@ -278,27 +282,30 @@
               </h3>
 
               <p class="project-description">
-                Partnered directly with the business owner to
-                redesign and ship a modern clinical med-spa
-                web experience — moving from iterative Figma
-                wireframes to a responsive React, Vite, and
-                Tailwind CSS build.
+                Collaborated directly with the business owner to design and 
+                prototype a modern clinical med-spa web experience using Figma, 
+                React, and Vite. Currently developing the production-ready 
+                web application using HTML, CSS, JavaScript, and Django (Python).
               </p>
 
-              <!-- Technologies -->
-              <ul class="project-tags" aria-label="Technologies used">
-                <li>Figma</li>
-                <li>React</li>
-                <li>Vite</li>
-                <li>Tailwind CSS</li>
-              </ul>
+              <div class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>Figma</li>
+                  <li>Python</li>
+                  <li>Django</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
 
-              <!-- Project links -->
-              <div class="project-actions">
-                <a href="projects.html#panacean-med-spa">
-                  View Project
-                  <span aria-hidden="true">→</span>
-                </a>
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="projects.html#panacean-med-spa">
+                    View Project
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
             </div>
           </article>
