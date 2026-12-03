@@ -166,7 +166,134 @@
         </div>
       </section>
 
+      <!-- TIMELINE SECTION -->
+      <section id="timeline-section" class="grid-3 about-timeline" aria-labelledby="timeline-heading">
+        <header class="section-header">
+          <h2 id="timeline-heading" class="section-heading">Key Milestones at a Glance</h2>
+          <p>A high-level look at my path — for full role responsibilities and formal bullet points, <a href="resume.html">open the Resume page</a>.</p>
+        </header>
 
+        <!-- Filters are revealed only when JavaScript initializes. -->
+        <div class="timeline-filters" role="group" aria-label="Filter timeline by category" hidden>
+          <button type="button" class="timeline-filter" data-filter="all" aria-pressed="true" aria-controls="timeline-list">
+            All Entries <span class="filter-count" data-count></span>
+          </button>
+          <button type="button" class="timeline-filter" data-filter="experience" aria-pressed="false" aria-controls="timeline-list">
+            Experience <span class="filter-count" data-count></span>
+          </button>
+          <button type="button" class="timeline-filter" data-filter="education" aria-pressed="false" aria-controls="timeline-list">
+            Education <span class="filter-count" data-count></span>
+          </button>
+          <button type="button" class="timeline-filter" data-filter="milestone" aria-pressed="false" aria-controls="timeline-list">
+            Milestones <span class="filter-count" data-count></span>
+          </button>
+        </div>
+        <p class="visually-hidden" id="timeline-status" role="status"></p>
+
+        <ol id="timeline-list" class="timeline-list">
+          <li class="timeline-entry" data-category="experience">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2026-10">Oct 2026</time> – <time datetime="2026-11">Nov 2026</time></p>
+                  <span class="timeline-category">Experience</span>
+                </div>
+                <h3 class="project-title">UX / UI Designer — Contract</h3>
+                <p class="timeline-organization">4S Graphics Inc · Contract Engagement</p>
+                <p class="project-description">Led a comprehensive website redesign in Figma — delivering wireframes, high-fidelity mockups, and written WCAG accessibility standards ready for engineering handoff.</p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>Figma</li>
+                  <li>Wireframing</li>
+                  <li>UI Design</li>
+                  <li>WCAG Accessibility</li>
+                  <li>Design Handoff</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <!-- Draft entries below: verify dates, credential title, and chronological order against your resume. -->
+          <li class="timeline-entry" data-category="experience">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <!-- Add verified date here. -->
+                  <span class="timeline-category">Experience</span>
+                </div>
+                <h3 class="project-title">Frontend Intern</h3>
+                <p class="timeline-organization">Voxitec</p>
+                <p class="project-description">Collaborated with stakeholders to turn brand goals and wireframes into responsive, WCAG-guided experiences.</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="education">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <!-- Add verified date here. -->
+                  <span class="timeline-category">Education</span>
+                </div>
+                <h3 class="project-title">BAS Web Development</h3>
+                <p class="timeline-organization">Broward College · Davie, FL</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="education">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <!-- Add verified date here. -->
+                  <span class="timeline-category">Education</span>
+                </div>
+                <h3 class="project-title">Business operations credentials</h3>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <!-- Add verified date here. -->
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">DEF CON 34</h3>
+                <p class="project-description">Explored ethical hacking and hardware workshops.</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <!-- Add verified date here. -->
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">CSS Zen Garden</h3>
+                <p class="project-description">Created an illustrated three-chapter scroll story using CSS and hand-drawn SVGs.</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2025">2025</time></p>
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">Pluto Hacks 2025</h3>
+                <p class="project-description">Shipped a PHP/MySQL application in 24 hours.</p>
+              </div>
+            </article>
+          </li>
+
+        </ol>
+      </section>
+    </main>
 
     <!-- FOOTER SECTION -->
     <footer class="site-footer grid-4">
