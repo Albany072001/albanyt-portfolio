@@ -401,3 +401,45 @@ function handleCategoryClick(event) {
   // Render the selected toolkit category//
   renderToolkit(category);
 }
+
+/* =======================
+   10. INITIALIZE TOOLKIT
+==========================*/
+
+function initializeToolkit() {
+
+  // Verify that the required HTML elements exist//
+  if (
+    !container ||
+    !filters ||
+    !cardTemplate ||
+    !skillTemplate
+  ) {
+    console.warn(
+      "Toolkit initialization failed: required HTML elements are missing."
+    );
+
+    return;
+  }
+
+  // Attach a single delegated click event listener//
+  filters.addEventListener(
+    "click",
+    handleCategoryClick
+  );
+
+  // Update the full toolkit button count//
+  const allButton = filters.querySelector(
+    '[data-category="all"]'
+  );
+
+  if (allButton) {
+    allButton.textContent =
+      `Full Toolkit (${toolkitData.length})`;
+  }
+
+  // Display all toolkit categories on initial page load
+  renderToolkit("all");
+}
+
+initializeToolkit();
