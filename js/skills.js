@@ -264,3 +264,23 @@ function createCard(group, index) {
   return fragment;
 }
 
+/* ===========================
+   05. ANIMATE SKILL METERS
+=============================== */
+
+function animateSkillMeters() {
+
+  // Select the newly rendered proficiency bars
+  const meters = container.querySelectorAll(
+    ".toolkit-skill-meter-fill"
+  );
+
+  // Schedule animations before the next browser repaint
+  requestAnimationFrame(() => {
+
+    meters.forEach(meter => {
+      meter.classList.add("is-animated");
+    });
+
+  });
+}
