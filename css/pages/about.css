@@ -1,0 +1,55 @@
+/* ================
+   MAIN GRID
+=================== */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "grid-1" "grid-2" "grid-3";
+    min-width: 0;
+}
+
+.about-layout > .grid-1,
+.about-layout > .grid-2,
+.about-layout > .grid-3 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: var(--section-padding) var(--container-padding);
+}
+
+/* =========================
+   GRID 1 — HERO SECTION
+============================ */
+
+.about-layout > .grid-1 {
+    grid-area: grid-1;
+    background-color: var(--bg-canvas);
+    gap: var(--space-10);
+}
+
+.about-hero-header {
+    padding-bottom: var(--space-10);
+    border-bottom: var(--border-width) solid var(--border-subtle);
+}
+
+.intro-heading {
+    line-height: var(--leading-tight);
+    max-width: 20ch;
+}
+
+.about-introduction {
+    display: grid;
+    gap: var(--space-5);
+    max-width: 75ch;
+}
+
+.about-introduction .about-lead {
+    color: var(--ink-primary);
+    font-size: var(--text-md);
+    font-weight: var(--weight-medium);
+}
+
