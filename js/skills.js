@@ -370,3 +370,34 @@ function renderToolkit(category = "all") {
 
   }
 }
+
+/* =================================
+   09. CATEGORY CLICK EVENT HANDLER
+==================================== */
+
+function handleCategoryClick(event) {
+
+  // Identify the clicked category button//
+  const button = event.target.closest(
+    "button[data-category]"
+  );
+
+  // Ignore clicks outside the category buttons//
+  if (!button || !filters.contains(button)) {
+    return;
+  }
+
+  // Retrieve the selected category//
+  const category = button.dataset.category;
+
+  // Validate the requested category//
+  const validCategory = category === "all" ||
+    toolkitData.some(group => group.category === category);
+
+  if (!validCategory) {
+    return;
+  }
+
+  // Render the selected toolkit category//
+  renderToolkit(category);
+}
