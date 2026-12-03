@@ -1,0 +1,146 @@
+/* =====================
+   01. TOOLKIT DATA
+=========================*/
+
+const toolkitData = [
+  {
+    category: "languages",
+    number: "01",
+    title: "Languages & Web Foundations",
+
+    technologies: [
+      "HTML", "CSS", "JavaScript",
+      "TypeScript", "PHP", "Python", "MySQL"
+    ],
+
+    skills: [
+      {
+        name: "HTML5 & Modern CSS3 (Scroll Timelines, Grid, SVG)",
+        level: 96,
+        label: "Core Daily",
+        description: "Semantic markup, CSS-only scroll storytelling, responsive layouts, and prefers-reduced-motion."
+      },
+      {
+        name: "JavaScript (ES6+) & TypeScript",
+        level: 90,
+        label: "Core Daily",
+        description: "Interactive UI controllers, typed React/Next.js components, and dynamic REST API rendering."
+      },
+      {
+        name: "PHP & MySQL",
+        level: 83,
+        label: "Coursework & Hackathons",
+        description: "Server-side programming, relational databases, and dynamic web applications."
+      },
+      {
+        name: "Python",
+        level: 70,
+        label: "Coursework",
+        description: "Programming fundamentals, automation, and data processing."
+      }
+    ]
+  },
+
+  {
+    category: "frameworks",
+    number: "02",
+    title: "Frameworks & Data Integration",
+
+    technologies: [
+      "React", "Next.js", "Tailwind CSS",
+      "Bootstrap", "REST APIs"
+    ],
+
+    skills: [
+      {
+        name: "React & Next.js",
+        level: 85,
+        label: "Internship / Client",
+        description: "Component-based architecture, reusable interfaces, and dynamic application development."
+      },
+      {
+        name: "Tailwind CSS & Bootstrap",
+        level: 85,
+        label: "Applied",
+        description: "Responsive interfaces, utility-first styling, and reusable design patterns."
+      },
+      {
+        name: "REST APIs & JSON",
+        level: 88,
+        label: "Core Daily",
+        description: "Asynchronous requests, data integration, error handling, and dynamic DOM rendering."
+      }
+    ]
+  },
+
+  {
+    category: "design",
+    number: "03",
+    title: "UI / UX Design & Accessibility",
+
+    technologies: [
+      "Figma", "Wireframing", "Prototyping",
+      "WCAG", "Responsive Design"
+    ],
+
+    skills: [
+      {
+        name: "UI / UX Design & Prototyping",
+        level: 92,
+        label: "Core Daily",
+        description: "User-centered interfaces, wireframes, high-fidelity prototypes, and intuitive navigation."
+      },
+      {
+        name: "WCAG & Web Accessibility",
+        level: 87,
+        label: "Applied",
+        description: "Semantic HTML, keyboard navigation, ARIA attributes, color contrast, and reduced-motion support."
+      },
+      {
+        name: "Responsive Web Design",
+        level: 95,
+        label: "Core Daily",
+        description: "Mobile-first layouts, CSS Grid, Flexbox, and adaptive interfaces."
+      }
+    ]
+  },
+
+  {
+    category: "tools",
+    number: "04",
+    title: "Tools & Collaboration",
+
+    technologies: [
+      "Git", "GitHub", "VS Code",
+      "Figma", "Agile", "DevTools"
+    ],
+
+    skills: [
+      {
+        name: "Git & GitHub",
+        level: 88,
+        label: "Core Daily",
+        description: "Version control, branching, pull requests, repository management, and collaborative development."
+      },
+      {
+        name: "VS Code & Browser DevTools",
+        level: 95,
+        label: "Core Daily",
+        description: "Development workflows, debugging, DOM inspection, and performance analysis."
+      },
+      {
+        name: "Figma & Design Handoff",
+        level: 90,
+        label: "Core Daily",
+        description: "Design systems, reusable components, collaborative prototyping, and design-to-code workflows."
+      },
+      {
+        name: "Agile & Client Collaboration",
+        level: 80,
+        label: "Internship / Client",
+        description: "Requirements gathering, iterative development, project coordination, and stakeholder communication."
+      }
+    ]
+  }
+];
+
