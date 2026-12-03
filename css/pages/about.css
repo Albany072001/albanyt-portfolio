@@ -139,7 +139,8 @@
     font-weight: var(--weight-semibold);
 }
 
-/* Category controls — state managed by about.js */
+/* Timeline Category */
+
 .timeline-filters {
     display: flex;
     flex-wrap: wrap;
@@ -149,6 +150,7 @@
     border-bottom: var(--border-width) solid var(--border-subtle);
 }
 
+/* Category buttons */
 .timeline-filter {
     display: inline-flex;
     align-items: center;
@@ -160,26 +162,40 @@
     border-radius: var(--radius-full);
     background-color: transparent;
     color: var(--ink-secondary);
+    font-family: inherit;
     font-size: var(--text-sm);
-    transition: background-color var(--transition-normal), color var(--transition-normal);
+    cursor: pointer;
+    transition:
+        background-color var(--transition-normal),
+        color var(--transition-normal);
 }
 
+/* Hover state */
 .timeline-filter:hover {
     background-color: var(--bg-subtle);
     color: var(--ink-primary);
 }
 
+/* Selected category */
 .timeline-filter[aria-pressed="true"] {
     background-color: var(--ink-primary);
     color: var(--bg-canvas);
 }
 
+/* Keyboard accessibility */
+.timeline-filter:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 4px;
+}
+
+/* Category entry count */
 .filter-count {
     font-family: var(--font-mono);
     font-size: var(--text-xs);
 }
 
 /* Timeline track and markers */
+
 .timeline-list {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -190,6 +206,7 @@
     position: relative;
 }
 
+/* Vertical timeline track */
 .timeline-list::before {
     content: "";
     position: absolute;
@@ -199,11 +216,13 @@
     background-color: var(--border-strong);
 }
 
+/* Individual timeline entry */
 .timeline-entry {
     position: relative;
     min-width: 0;
 }
 
+/* Timeline marker */
 .timeline-entry::before {
     content: "";
     position: absolute;
@@ -214,6 +233,13 @@
     border-radius: var(--radius-full);
     background-color: var(--ink-muted);
     box-shadow: 0 0 0 4px var(--bg-canvas);
+}
+
+/* JavaScript Filteting */
+
+.timeline-filters[hidden],
+.timeline-entry[hidden] {
+    display: none;
 }
 
 .project-card {
