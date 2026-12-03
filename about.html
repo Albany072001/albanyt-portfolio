@@ -1,42 +1,463 @@
 <!DOCTYPE html>
-<html lang="en">                                  
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About | Albany Tafuro</title>          
-  <meta name="description" content="Background, education and career timeline of Albany Tafuro, including hackathons and conferences."> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | Albany Tafuro</title>          
+    <meta name="description" content="Background, education and career timeline of Albany Tafuro, including hackathons and conferences."> 
+  
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/about.css">
+  
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Albany Tafuro",
+        "jobTitle": "Front-end developer & UI/UX Designer",
+        "url": "https://albany072001.github.io/albanyt-portfolio/about.html",
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
+        "sameAs": [
+          "https://github.com/albany072001",
+          "https://www.linkedin.com/in/albany-tafuro-33b622220/"
+        ]
+      }
+    </script>
+  </head>
+  <body class="page-layout">
 
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/pages/about.css">
+    <!-- HEADER SECTION -->
+    <header class="site-header">
 
-  <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Albany Tafuro",
-    "jobTitle": "Front-end developer & UI/UX Designer",
-    "url": "https://albany072001.github.io/albanyt-portfolio/about.html",
-    "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
-    "sameAs": [
-      "https://github.com/albany072001",
-      "https://www.linkedin.com/in/albany-tafuro-33b622220/"
-    ]
-  }
-  </script>
-</head>
-    <body>
-    <header>
-        <nav aria-label="Main">...</nav>
+      <!-- Brand and header controls -->
+      <div class="header-container">
+
+        <!-- Brand identity -->
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">AT</span>
+
+          <div class="brand-identity">
+            <span class="brand-name">Albany Tafuro.</span>
+            <span class="brand-title">Front-End · UI/UX</span>
+          </div>
+        </a>
+
+        <!-- Header controls -->
+        <div class="header-controls">
+          <!-- Theme toggle -->
+          <button type="button" id="theme-toggle" class="control-button" aria-label="Dark mode" aria-pressed="false">
+            <img src="assets/icons/night.png" alt="Button for Dark mode">
+          </button>
+
+          <!-- Mobile menu toggle -->
+          <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <img src="assets/icons/menu.png" alt="Button for Menu">
+          </button>
+          <a href="contact.html" class="button button-primary header-contact">Get in Touch</a>
+        </div>
+
+        <!-- Primary navigation -->
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
+
+          <ul>
+            <li>
+              <a href="index.html">
+                <span class="nav-number" aria-hidden="true">01</span>
+                <span class="nav-name">Home</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="about.html" aria-current="page">
+                <span class="nav-number" aria-hidden="true">02</span>
+                <span class="nav-name">About</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="skills.html">
+                <span class="nav-number" aria-hidden="true">03</span>
+                <span class="nav-name">Skills</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="projects.html">
+                <span class="nav-number" aria-hidden="true">04</span>
+                <span class="nav-name">Projects</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="resume.html">
+                <span class="nav-number" aria-hidden="true">05</span>
+                <span class="nav-name">Resume</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="contact.html">
+                <span class="nav-number" aria-hidden="true">06</span>
+                <span class="nav-name">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-        <h1>About</h1>              <!-- item 1: exactly ONE h1 per page -->
-        <section>...</section>
+    <!-- MAIN CONTENT -->
+    <main class="about-layout">
+
+      <!-- HERO SECTION -->
+      <section id="hero-section" class="grid-1 about-hero" aria-labelledby="hero-heading">
+        <header class="about-hero-header">
+          <h1 id="hero-heading" class="intro-heading">
+            Balancing creativity, usability, and
+            <span class="heading-accent">front-end</span>
+            architecture<span class="heading-accent">.</span>
+          </h1>
+        </header>
+
+        <div class="about-introduction">
+          <p class="about-lead">
+            My interest in web development extends beyond writing code or making screens look appealing
+            — successful digital products require a thoughtful balance between creativity, accessibility,
+            usability, and technical structure.
+          </p>
+
+          <p>
+            Because I enjoy both the UX/UI design process in Figma and the front-end build process in HTML,
+            CSS, JavaScript, React, and Next.js, I approach every project with both the user's journey and
+            the underlying codebase in mind. During my internship at <strong>Voxitec</strong> and my UX/UI contract
+            with <strong>4S Graphics Inc</strong>, I collaborated directly with stakeholders to turn brand goals
+            and wireframes into responsive, WCAG-guided experiences.
+          </p>
+
+          <p>
+            As artificial intelligence continues to reshape software development, I believe human creativity,
+            critical thinking, and strong fundamentals matter more than ever. Whether hand-drawing SVGs for a
+            zero-JavaScript CSS scroll story, shipping web applications in 24 hours at <strong>Pluto Hacks 2024, 2025 & 2026</strong>,
+            or soldering hardware and exploring ethical hacking at <strong>DEF CON 34</strong>, I am motivated
+            by building original and creative work.
+          </p>
+        </div>
+      </section>
+
+      <!-- VALUES SECTION -->
+      <section id="values-section" class="grid-2 about-values" aria-labelledby="values-heading">
+        <header class="section-header">
+          <h2 id="values-heading" class="section-heading">Values Shaping My Design &amp; Code</h2>
+        </header>
+
+        <div class="explore-grid values-grid">
+          <article class="explore-card value-card">
+            <p class="explore-label" aria-hidden="true">01</p>
+            <h3 class="explore-title">Design Decisions Built for Code</h3>
+            <p class="explore-description">
+              Understanding how wireframes translate into DOM structure, CSS layers, and React
+              components lets me design interfaces that are both expressive and practical to engineer.
+            </p>
+          </article>
+
+          <article class="explore-card value-card">
+            <p class="explore-label" aria-hidden="true">02</p>
+            <h3 class="explore-title">Accessibility as a Written Standard</h3>
+            <p class="explore-description">
+              From authoring WCAG contrast and typography guidelines at 4S Graphics
+              Inc to supporting prefers-reduced-motion, usability starts with inclusive defaults.
+            </p>
+          </article>
+
+          <article class="explore-card value-card">
+            <p class="explore-label" aria-hidden="true">03</p>
+            <h3 class="explore-title">Human Judgment in an AI Era</h3>
+            <p class="explore-description">
+              While emerging tools accelerate delivery, human creativity, critical
+              thinking, semantic fundamentals, and empathy for the end user remain irreplaceable.
+            </p>
+          </article>
+
+          <article class="explore-card value-card">
+            <p class="explore-label" aria-hidden="true">04</p>
+            <h3 class="explore-title">Security &amp; Stakeholder Trust</h3>
+            <p class="explore-description">
+              Shaped by DEF CON 34 workshops and business operations credentials, I treat secure
+              web practices, clear documentation, and confidential data seriously.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- TIMELINE SECTION -->
+      <section id="timeline-section" class="grid-3 about-timeline" aria-labelledby="timeline-heading">
+        <header class="section-header">
+          <h2 id="timeline-heading" class="section-heading">Key Milestones at a Glance</h2>
+          <p>A high-level look at my path — for full role responsibilities and formal bullet points, <a href="resume.html">open the Resume page</a>.</p>
+        </header>
+
+        <!-- Filters revealed when JavaScript initializes -->
+        <div class="timeline-filters" role="group" aria-label="Filter timeline by category" hidden>
+          <button type="button" class="timeline-filter" data-filter="all" aria-pressed="true" aria-controls="timeline-list">
+            All Entries <span class="filter-count" data-count></span>
+          </button>
+
+          <button type="button" class="timeline-filter" data-filter="experience" aria-pressed="false" aria-controls="timeline-list">
+            Experience <span class="filter-count" data-count></span>
+          </button>
+
+          <button type="button" class="timeline-filter" data-filter="education" aria-pressed="false" aria-controls="timeline-list">
+            Education <span class="filter-count" data-count></span>
+          </button>
+
+          <button type="button" class="timeline-filter" data-filter="milestone" aria-pressed="false" aria-controls="timeline-list">
+            Milestones <span class="filter-count" data-count></span>
+          </button>
+        </div>
+        <p class="visually-hidden" id="timeline-status" role="status"></p>
+
+        <ol id="timeline-list" class="timeline-list">
+          <li class="timeline-entry" data-category="experience">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2026-10">Oct 2026</time> – <time datetime="2026-11">Nov 2026</time></p>
+                  <span class="timeline-category">Experience</span>
+                </div>
+                <h3 class="project-title">UX / UI Designer — Contract</h3>
+                <p class="timeline-organization">4S Graphics Inc · Contract Engagement</p>
+                <p class="project-description">
+                  Led a comprehensive website redesign in Figma — delivering wireframes, high-fidelity mockups, 
+                  and written WCAG accessibility standards ready for engineering handoff.
+                </p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>Figma</li>
+                  <li>Wireframing</li>
+                  <li>UI Design</li>
+                  <li>WCAG Accessibility</li>
+                  <li>Design Handoff</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="experience">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-07">Jul 2026</time></p>
+                  <span class="timeline-category">Experience</span>
+                </div>
+                <h3 class="project-title">Frontend Intern</h3>
+                <p class="timeline-organization">Voxitec · Web Development Internship</p>
+                <p class="project-description">
+                  Translated Figma wireframes into responsive production web pages using Next.js, React, 
+                  TypeScript, and Tailwind CSS alongside engineering and design stakeholders
+                </p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>React</li>
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Tailwind CSS</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Figma</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2026-08">2026</time></p>
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">DEF CON 34</h3>
+                <p class="timeline-organization">Las Vegas, NV</p>
+                <p class="project-description">Explored ethical hacking and hardware workshops.</p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>Cybersecurity</li>
+                  <li>Networking</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2026-11">2026</time></p>
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">Pluto Hacks 2026</h3>
+                <p class="timeline-organization">Broward College · Davie, FL</p>
+                <p class="project-description">
+                  Helped develop an AI-powered cybersecurity learning platform that provides interactive sandbox 
+                  environments for web developers to explore common vulnerabilities and practice secure 
+                  development in a safe, risk-free setting.
+                </p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>ChatGPT</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2025">2025</time></p>
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">Pluto Hacks 2025</h3>
+                <p class="timeline-organization">Broward College · Davie, FL</p>
+                <p class="project-description">
+                  Developed DTC (Digital Time Capsule) with a team member, a web application that allows users
+                  to preserve digital memories, personal files, and creative content in virtual time capsules that
+                  remain sealed until a selected future date.
+                </p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>PHP</li>
+                  <li>MySQL</li>
+                  <li>Figma</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="milestone">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2024">2024</time></p>
+                  <span class="timeline-category">Milestone</span>
+                </div>
+                <h3 class="project-title">Pluto Hacks 2024</h3>
+                <p class="timeline-organization">Broward College · Davie, FL</p>
+                <p class="project-description">
+                  Designed & built UnityBridge with team members, a web app prototype developed in 24 hours to support first
+                  responders during hurricane recovery through real-time updates, risk assessment, and improved communication.
+                </p>
+                <ul class="project-tags" aria-label="Skills used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Python</li>
+                  <li>Figma</li>
+                  <li>Django</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="education">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2024-08">Aug 2024</time> – <time datetime="2028-05">May 2028</time></p>
+                  <span class="timeline-category">Education</span>
+                </div>
+                <h3 class="project-title">BAS Information Technology - Web Development</h3>
+                <p class="timeline-organization">Broward College · Davie, FL</p>
+                <p class="project-description">
+                  Pursuing a BAS degree concentrated in Web Development alongside a Technical Certificate in Graphic 
+                  Design Support (Expected June 2028), uniting full-stack web engineering with visual communication.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-entry" data-category="education">
+            <article class="timeline-card project-card">
+              <div class="project-content">
+                <div class="project-meta timeline-meta">
+                  <p class="timeline-date"><time datetime="2020-09">Sep 2020</time> – <time datetime="2024-05">May 2024</time></p>  
+                  <span class="timeline-category">Education</span>
+                </div>
+                <h3 class="project-title">Associate of Arts — Business Administration</h3>
+                <p class="timeline-organization">Broward College · Davie, FL</p>
+                <p class="project-description">
+                  Completed foundational degree in Business Administration, grounding technical product 
+                  work in stakeholder alignment, operations, and client communication.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </section>
     </main>
 
-    <footer>...</footer>
+    <!-- FOOTER SECTION -->
+    <footer class="site-footer grid-4">
+      <div class="footer-container">
+        <!-- Footer brand and contact information -->
+        <div class="footer-identity">
+          <a href="index.html" class="brand">
+            <span class="brand-logo" aria-hidden="true">AT</span>
+
+            <div class="brand-identity">
+              <span class="brand-name">Albany Tafuro.</span>
+              <span class="brand-title">Coral Springs, FL</span>
+            </div>
+          </a>
+
+          <address class="footer-contact">
+            <a href="mailto:Albany.tafuro@gmail.com">
+              Albany.tafuro@gmail.com
+            </a>
+          </address>
+        </div>
+
+        <!-- Footer navigation -->
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Additional links -->
+        <ul class="footer-resources">
+          <li>
+            <a href="https://github.com/Albany072001">
+              GitHub
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="assets/documents/resume.pdf" download>
+              Resume PDF
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+          <small>
+            &copy; 2026 Albany Tafuro. All rights reserved.
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
     <script src="js/main.js"></script>
-    </body>
+    <script src="js/timeline.js"></script>
+  </body>
 </html>
