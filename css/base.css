@@ -96,10 +96,10 @@
     --elevation-modal: 0 32px 80px -24px var(--shadow-modal);
 
     /* Shared layout dimensions for container */
-    --container-max-width: 1280px;
+    --container-max-width: 1440px;
     --container-padding: var(--space-4);
     --section-padding: var(--space-12);
-    --grid-gap: var(--space-6);
+    --grid-gap: var(--space-4);
 
     /* Component spacing */
     --card-padding: var(--space-5);
@@ -119,6 +119,13 @@
     --z-header: 100;
     --z-overlay: 200;
     --z-modal: 300;
+
+    /*Toolkit styling*/
+    --toolkit-radius: calc((var(--radius-md) + var(--radius-lg)) / 2);
+    --toolkit-card-padding: calc(var(--space-6) + var(--space-1));
+    --toolkit-meter-height: 0.3125rem;
+    --toolkit-meter-duration: 900ms;
+    --toolkit-meter-easing: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* ====================================
@@ -372,12 +379,6 @@ button:disabled {
 ============================= */
 
 :root {
-    --container-max-width: 1440px;
-
-    --container-padding: var(--space-4);
-    --section-padding: var(--space-12);
-    --grid-gap: var(--space-4);
-
     --grid-columns: 1;
 
     /* Fluid typography */
