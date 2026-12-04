@@ -47,6 +47,7 @@
 ============================ */
 .skills-layout > .grid-2 {
     grid-area: grid-2;
+    gap: var(--space-10);
 }
 
 .toolkit-filters {
