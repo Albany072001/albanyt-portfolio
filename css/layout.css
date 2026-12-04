@@ -10,10 +10,6 @@
     min-height: 100dvh;
 }
 
-.page-layout > main {
-    min-width: 0;
-}
-
 /* ===============================
    02. SHARED CONTENT CONTAINER
 ================================== */
@@ -44,10 +40,7 @@
 .header-container {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-        "brand controls"
-        "nav   nav";
-
+    grid-template-areas: "brand controls";
     align-items: center;
     column-gap: var(--space-3);
     width: 100%;
@@ -436,15 +429,6 @@ html:not(.js-enabled) #theme-toggle {
 
 @media (min-width: 1024px) {
 
-    /* Header grid */
-    .header-container {
-        grid-template-columns: auto minmax(0, 1fr) auto;
-        grid-template-areas:
-            "brand nav controls";
-        
-        gap: var(--space-6);
-    }
-
     /* Navigation */
     .primary-navigation,
     .js-enabled .primary-navigation {
@@ -485,11 +469,6 @@ html:not(.js-enabled) #theme-toggle {
 
     /* Footer */
     .footer-container {
-        grid-template-areas:
-            "identity navigation"
-            "resources resources"
-            "bottom bottom";
-
         padding-block: var(--space-16);
     }
 
@@ -507,10 +486,6 @@ html:not(.js-enabled) #theme-toggle {
 }
 
 /* A collapsed menu must not leave an empty grid row. */
-.header-container {
-    grid-template-areas: "brand controls";
-}
-
 .header-container:has(.primary-navigation.is-open),
 html:not(.js-enabled) .header-container {
     grid-template-areas: "brand controls" "nav nav";
