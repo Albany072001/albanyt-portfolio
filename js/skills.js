@@ -1,3 +1,4 @@
+
 /* =====================
    01. TOOLKIT DATA
 =========================*/
@@ -199,14 +200,12 @@ function createSkill(skill) {
   // Keep proficiency values within the valid range //
   const level = Math.min(100, Math.max(0, skill.level));
 
-  // Update accessibility attributes//
+  // Update accessibility attributes //
   meter.setAttribute("aria-label", skill.name);
-  meter.setAttribute("aria-valuemin", "0");
-  meter.setAttribute("aria-valuemax", "100");
   meter.setAttribute("aria-valuenow", String(level));
 
   meter.setAttribute(
-    "aria-valuetext",   
+    "aria-valuetext",
     `${level} out of 100 — ${skill.label}`
   );
 
@@ -223,25 +222,19 @@ function createSkill(skill) {
    04. CREATE TOOLKIT CARD
 ================================== */
 
-function createCard(group, index) {
+function createCard(group) {
 
-  // Clone the reusable HTML card template//
+  // Clone the reusable HTML card template //
   const fragment = cardTemplate.content.cloneNode(true);
 
   const card = fragment.querySelector(".toolkit-card");
 
-  // Assign a unique ID and category//
+  // Assign a unique ID and category //
   card.id = `toolkit-${group.category}`;
 
   card.dataset.category = group.category;
 
-  // Stagger the card entrance animation//
-  card.style.setProperty(
-    "--card-delay",
-    `${index * 80}ms`
-  );
-
-  // Populate card header//
+  // Populate card header //
   fragment.querySelector(".toolkit-card-number")
     .textContent = `TOOLKIT ${group.number}`;
 
@@ -251,12 +244,12 @@ function createCard(group, index) {
   fragment.querySelector(".toolkit-card-technologies")
     .textContent = group.technologies.join(" · ");
 
-  // Reference the skill list//
+  // Reference the skill list //
   const list = fragment.querySelector(
     ".toolkit-skill-list"
   );
 
-  // Generate and append individual skills//
+  // Generate and append individual skills //
   group.skills.forEach(skill => {
     list.append(createSkill(skill));
   });
@@ -270,18 +263,16 @@ function createCard(group, index) {
 
 function animateSkillMeters() {
 
-  // Select the newly rendered proficiency bars//
+  // Select the newly rendered proficiency bars //
   const meters = container.querySelectorAll(
     ".toolkit-skill-meter-fill"
   );
 
-  // Schedule animations before the next browser repaint//
+  // Schedule animations before the next browser repaint //
   requestAnimationFrame(() => {
-
-    meters.forEach(meter => {
-      meter.classList.add("is-animated");
+    requestAnimationFrame(() => {
+      meters.forEach(meter => meter.classList.add("is-animated"));
     });
-
   });
 }
 
@@ -300,10 +291,7 @@ function updateActiveFilter(category) {
     // Determine whether this button is selected //
     const active = button.dataset.category === category;
 
-    // Update its visual state
-    button.classList.toggle("is-active", active);
-
-    // Update its accessibility state//
+    // Update its accessibility state //
     button.setAttribute(
       "aria-pressed",
       String(active)
@@ -318,12 +306,12 @@ function updateActiveFilter(category) {
 
 function filterToolkit(category) {
 
-  // Return every toolkit category//
+  // Return every toolkit category //
   if (category === "all") {
     return toolkitData;
   }
 
-  // Return only the selected category//
+  // Return only the selected category //
   return toolkitData.filter(
     group => group.category === category
   );
@@ -335,31 +323,31 @@ function filterToolkit(category) {
 
 function renderToolkit(category = "all") {
 
-  // Retrieve the selected toolkit data//
+  // Retrieve the selected toolkit data //
   const visibleGroups = filterToolkit(category);
 
-  // Create a temporary document fragment//
+  // Create a temporary document fragment //
   const fragment = document.createDocumentFragment();
 
-  // Generate the corresponding toolkit cards//
-  visibleGroups.forEach((group, index) => {
+  // Generate the corresponding toolkit cards //
+  visibleGroups.forEach(group => {
 
-    const card = createCard(group, index);
+    const card = createCard(group);
 
     fragment.append(card);
 
   });
 
-  // Replace existing cards with newly generated cards//
+  // Replace existing cards with newly generated cards //
   container.replaceChildren(fragment);
 
-  // Update the selected category button//
+  // Update the selected category button //
   updateActiveFilter(category);
 
-  // Animate the newly injected proficiency bars//
+  // Animate the newly injected proficiency bars //
   animateSkillMeters();
 
-  // Announce the updated results to assistive technology//
+  // Announce the updated results to assistive technology //
   if (status) {
 
     const count = visibleGroups.length;
@@ -377,20 +365,20 @@ function renderToolkit(category = "all") {
 
 function handleCategoryClick(event) {
 
-  // Identify the clicked category button//
+  // Identify the clicked category button //
   const button = event.target.closest(
     "button[data-category]"
   );
 
-  // Ignore clicks outside the category buttons//
+  // Ignore clicks outside the category buttons //
   if (!button || !filters.contains(button)) {
     return;
   }
 
-  // Retrieve the selected category//
+  // Retrieve the selected category //
   const category = button.dataset.category;
 
-  // Validate the requested category//
+  // Validate the requested category //
   const validCategory = category === "all" ||
     toolkitData.some(group => group.category === category);
 
@@ -398,7 +386,7 @@ function handleCategoryClick(event) {
     return;
   }
 
-  // Render the selected toolkit category//
+  // Render the selected toolkit category //
   renderToolkit(category);
 }
 
@@ -408,7 +396,7 @@ function handleCategoryClick(event) {
 
 function initializeToolkit() {
 
-  // Verify that the required HTML elements exist//
+  // Verify that the required HTML elements exist //
   if (
     !container ||
     !filters ||
@@ -422,13 +410,13 @@ function initializeToolkit() {
     return;
   }
 
-  // Attach a single delegated click event listener//
+  // Attach a single delegated click event listener //
   filters.addEventListener(
     "click",
     handleCategoryClick
   );
 
-  // Update the full toolkit button count//
+  // Update the full toolkit button count //
   const allButton = filters.querySelector(
     '[data-category="all"]'
   );
@@ -438,7 +426,7 @@ function initializeToolkit() {
       `Full Toolkit (${toolkitData.length})`;
   }
 
-  // Display all toolkit categories on initial page load
+  // Display all toolkit categories on initial page load //
   renderToolkit("all");
 }
 
