@@ -27,10 +27,8 @@
     </script>
   </head>
   <body class="page-layout">
-
     <!-- HEADER SECTION -->
     <header class="site-header">
-
       <!-- Brand and header controls -->
       <div class="header-container">
 
@@ -60,47 +58,46 @@
 
         <!-- Primary navigation -->
         <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
-
           <ul>
             <li>
-              <a href="index.html" aria-current="page">
+              <a href="index.html">
                 <span class="nav-number" aria-hidden="true">01</span>
-                <span class="nav-name">Home</span>
+                <span>Home</span>
               </a>
             </li>
 
             <li>
               <a href="about.html">
                 <span class="nav-number" aria-hidden="true">02</span>
-                <span class="nav-name">About</span>
+                <span>About</span>
               </a>
             </li>
 
             <li>
-              <a href="skills.html">
+              <a href="skills.html" aria-current="page">
                 <span class="nav-number" aria-hidden="true">03</span>
-                <span class="nav-name">Skills</span>
+                <span>Skills</span>
               </a>
             </li>
 
             <li>
               <a href="projects.html">
                 <span class="nav-number" aria-hidden="true">04</span>
-                <span class="nav-name">Projects</span>
+                <span>Projects</span>
               </a>
             </li>
 
             <li>
               <a href="resume.html">
                 <span class="nav-number" aria-hidden="true">05</span>
-                <span class="nav-name">Resume</span>
+                <span>Resume</span>
               </a>
             </li>
 
             <li>
               <a href="contact.html">
                 <span class="nav-number" aria-hidden="true">06</span>
-                <span class="nav-name">Contact</span>
+                <span>Contact</span>
               </a>
             </li>
           </ul>
@@ -108,159 +105,161 @@
       </div>
     </header>
 
-    <!-- HERO SECTION -->
-    <section id="hero-section" class="grid-1 about-hero" aria-labelledby="hero-heading">
-      <header class="about-hero-header">
-        <h1 id="hero-heading" class="intro-heading">
-          Design-to-code
-          <span class="heading-accent">toolkit</span>
-          &amp; workflow<span class="heading-accent">.</span>
-        </h1>
-      </header>
+    <!-- MAIN CONTENT -->
+    <main class="skills-layout">
+      <!-- HERO SECTION -->
+      <section id="hero-section" class="grid-1 skills-hero" aria-labelledby="hero-heading">
+        <header>
+          <h1 id="hero-heading" class="intro-heading">
+            Design-to-code
+            <span class="heading-accent">toolkit</span>
+            &amp; workflow<span class="heading-accent">.</span>
+          </h1>
+        </header>
 
-      <div class="about-introduction">
-        <p class="about-lead">
-          A look at how I guide a project from the first conversation and rough sketches to
-          a polished, easy-to-navigate experience.
-        </p>
-      </div>
-    </section>
+        <div class="skills-introduction">
+          <p class="skills-lead">
+            A look at how I guide a project from the first conversation and rough sketches to
+            a polished, easy-to-navigate experience.
+          </p>
+        </div>
+      </section>
 
-    <!-- TOOLKIT CONTENT -->
-    <section id="toolkit-section" class=" grid-2 toolkit-section" aria-label="Technical toolkit">
+      <!-- TOOLKIT CONTENT -->
+      <section id="toolkit-section" class="grid-2 toolkit-section" aria-label="Technical toolkit">
 
-      <!-- Category filter controls -->
-      <div id="toolkit-filters" class="toolkit-filters" role="group" aria-label="Filter technical skills">
-        <button type="button" id="filter-all" class="toolkit-filter is-active" data-category="all" aria-pressed="true" aria-controls="toolkit-cards">
-          Full Toolkit (4)
-        </button>
+        <!-- Category filter controls -->
+        <div id="toolkit-filters" class="toolkit-filters" role="group" aria-label="Filter technical skills">
+          <button type="button" id="filter-all" class="toolkit-filter" data-category="all" aria-pressed="true" aria-controls="toolkit-cards">
+            Full Toolkit (4)
+          </button>
 
-        <button type="button" id="filter-languages" class="toolkit-filter" data-category="languages" aria-pressed="false" aria-controls="toolkit-cards">
-          Languages
-        </button>
+          <button type="button" id="filter-languages" class="toolkit-filter" data-category="languages" aria-pressed="false" aria-controls="toolkit-cards">
+            Languages
+          </button>
 
-        <button type="button" id="filter-frameworks" class="toolkit-filter" data-category="frameworks" aria-pressed="false" aria-controls="toolkit-cards">
-          Frameworks &amp; APIs
-        </button>
+          <button type="button" id="filter-frameworks" class="toolkit-filter" data-category="frameworks" aria-pressed="false" aria-controls="toolkit-cards">
+            Frameworks &amp; APIs
+          </button>
 
-        <button type="button" id="filter-design" class="toolkit-filter" data-category="design" aria-pressed="false" aria-controls="toolkit-cards">
-          UI / UX &amp; WCAG
-        </button>
+          <button type="button" id="filter-design" class="toolkit-filter" data-category="design" aria-pressed="false" aria-controls="toolkit-cards">
+            UI / UX &amp; WCAG
+          </button>
 
-        <button type="button" id="filter-tools" class="toolkit-filter" data-category="tools" aria-pressed="false" aria-controls="toolkit-cards">
-          Tools &amp; Collaboration
-        </button>
-      </div>
+          <button type="button" id="filter-tools" class="toolkit-filter" data-category="tools" aria-pressed="false" aria-controls="toolkit-cards">
+            Tools &amp; Collaboration
+          </button>
+        </div>
 
-      <!-- Accessible filter status -->
-      <p id="toolkit-status" class="toolkit-status" role="status"></p>
+        <!-- Accessible filter status -->
+        <p id="toolkit-status" class="visually-hidden" role="status"></p>
 
-      <!-- Dynamically generated toolkit cards -->
-      <div id="toolkit-cards" class="toolkit-cards"></div>
+        <!-- Dynamically generated toolkit cards -->
+        <div id="toolkit-cards" class="toolkit-cards"></div>
 
-      <!-- Toolkit card template -->
-      <template id="toolkit-card-template">
-        <article class="toolkit-card">
+        <!-- Toolkit card template -->
+        <template id="toolkit-card-template">
+          <article class="toolkit-card">
 
-          <header class="toolkit-card-header">
-            <span class="toolkit-card-number"></span>
-            <h2 class="toolkit-card-title"></h2>
-            <p class="toolkit-card-technologies"></p>
-          </header>
+            <header class="toolkit-card-header">
+              <span class="toolkit-card-number"></span>
+              <h2 class="toolkit-card-title"></h2>
+              <p class="toolkit-card-technologies"></p>
+            </header>
 
-          <ul class="toolkit-skill-list"></ul>
-        </article>
-      </template>
+            <ul class="toolkit-skill-list"></ul>
+          </article>
+        </template>
 
-      <!-- Individual skill template -->
-      <template id="toolkit-skill-template">
+        <!-- Individual skill template -->
+        <template id="toolkit-skill-template">
 
-        <li class="toolkit-skill">
+          <li class="toolkit-skill">
 
-          <div class="toolkit-skill-header">
-            <h3 class="toolkit-skill-name"></h3>
-            <span class="toolkit-skill-label"></span>
-          </div>
-
-          <div class="toolkit-skill-meter"
-               role="meter"
-               aria-valuemin="0"
-               aria-valuemax="100">
-
-            <div class="toolkit-skill-meter-fill"
-                 aria-hidden="true">
+            <div class="toolkit-skill-header">
+              <h3 class="toolkit-skill-name"></h3>
+              <span class="toolkit-skill-label"></span>
             </div>
-          </div>
-          <p class="toolkit-skill-description"></p>
-        </li>
-      </template>
 
-      <noscript>
-        JavaScript is required to display the interactive toolkit.
-      </noscript>
-    </section>
+            <div
+              class="toolkit-skill-meter"
+              role="meter"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="toolkit-skill-meter-fill" aria-hidden="true"></div>
+            </div>
+            <p class="toolkit-skill-description"></p>
+          </li>
+        </template>
 
-    <!-- HOW I WORK SECTION -->
-    <section id="how-i-work-section" class="grid-2" aria-labelledby="how-i-work-heading">
-      <header class="section-header">
-        <p class="section-eyebrow">How I Work</p>
+        <noscript>
+          JavaScript is required to display the interactive toolkit.
+        </noscript>
+      </section>
 
-        <h2 id="how-i-work-heading" class="section-heading">
-          From Figma Wireframes to Live Builds
-        </h2>
+      <!-- HOW I WORK SECTION -->
+      <section id="how-i-work-section" class="grid-3 workflow-section" aria-labelledby="how-i-work-heading">
+        <header class="section-header">
+          <p class="section-label">How I Work</p>
 
-        <a href="#projects-section" class="section-link">
-          See Live Builds <span aria-hidden="true">&rarr;</span>
-        </a>
-      </header>
+          <h2 id="how-i-work-heading" class="section-heading">
+            From Figma Wireframes to Live Builds
+          </h2>
 
-      <div class="explore-grid">
+          <a href="projects.html" class="section-link">
+            See Live Builds <span aria-hidden="true">&rarr;</span>
+          </a>
+        </header>
 
-        <article class="explore-card">
-          <p class="explore-label" aria-hidden="true">STEP 01</p>
-          <h3 class="explore-title">
-            Stakeholder Goals &amp; Figma Wireframes
-          </h3>
-          <p class="explore-description">
-            Align on brand identity, user flow, and visual
-            hierarchy in Figma before writing code.
-          </p>
-        </article>
+        <div class="explore-grid">
 
-        <article class="explore-card">
-          <p class="explore-label" aria-hidden="true">STEP 02</p>
-          <h3 class="explore-title">
-            WCAG &amp; Semantic Architecture
-          </h3>
-          <p class="explore-description">
-            Set contrast ratios, readable typography,
-            HTML landmarks, and modular CSS layers.
-          </p>
-        </article>
+          <article class="explore-card">
+            <p class="explore-label" aria-hidden="true">STEP 01</p>
+            <h3 class="explore-title">
+              Stakeholder Goals &amp; Figma Wireframes
+            </h3>
+            <p class="explore-description">
+              Align on brand identity, user flow, and visual
+              hierarchy in Figma before writing code.
+            </p>
+          </article>
 
-        <article class="explore-card">
-          <p class="explore-label" aria-hidden="true">STEP 03</p>
-          <h3 class="explore-title">
-            Responsive Build &amp; Data Wiring
-          </h3>
-          <p class="explore-description">
-            Develop responsive interfaces, integrate data,
-            and implement interactive functionality.
-          </p>
-        </article>
+          <article class="explore-card">
+            <p class="explore-label" aria-hidden="true">STEP 02</p>
+            <h3 class="explore-title">
+              WCAG &amp; Semantic Architecture
+            </h3>
+            <p class="explore-description">
+              Set contrast ratios, readable typography,
+              HTML landmarks, and modular CSS layers.
+            </p>
+          </article>
 
-        <article class="explore-card">
-          <p class="explore-label" aria-hidden="true">STEP 04</p>
-          <h3 class="explore-title">
-            Feedback Iteration &amp; Handoff
-          </h3>
-          <p class="explore-description">
-            Refine cross-device usability with stakeholders 
-            and ship documented builds on GitHub.
-          </p>
-        </article>
-      </div>
-    </section>
+          <article class="explore-card">
+            <p class="explore-label" aria-hidden="true">STEP 03</p>
+            <h3 class="explore-title">
+              Responsive Build &amp; Data Wiring
+            </h3>
+            <p class="explore-description">
+              Develop responsive interfaces, integrate data,
+              and implement interactive functionality.
+            </p>
+          </article>
+
+          <article class="explore-card">
+            <p class="explore-label" aria-hidden="true">STEP 04</p>
+            <h3 class="explore-title">
+              Feedback Iteration &amp; Handoff
+            </h3>
+            <p class="explore-description">
+              Refine cross-device usability with stakeholders
+              and ship documented builds on GitHub.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
 
     <!-- FOOTER SECTION -->
     <footer class="site-footer grid-4">
@@ -286,9 +285,9 @@
         <!-- Footer navigation -->
         <nav class="footer-navigation" aria-label="Footer navigation">
           <ul>
-            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="skills.html">Skills</a></li>
+            <li><a href="skills.html" aria-current="page">Skills</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="resume.html">Resume</a></li>
             <li><a href="contact.html">Contact</a></li>
