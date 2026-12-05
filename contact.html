@@ -26,17 +26,217 @@
   }
   </script>
 </head>
-    <body>
-    <header>
-        <nav aria-label="Main">...</nav>
+  <body class="page-layout">
+    <!-- HEADER SECTION -->
+    <header class="site-header">
+      <!-- Brand and header controls -->
+      <div class="header-container">
+
+        <!-- Brand identity -->
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">AT</span>
+
+          <div class="brand-identity">
+            <span class="brand-name">Albany Tafuro.</span>
+            <span class="brand-title">Front-End · UI/UX</span>
+          </div>
+        </a>
+
+        <!-- Header controls -->
+        <div class="header-controls">
+          <!-- Theme toggle -->
+          <button type="button" id="theme-toggle" class="control-button" aria-label="Dark mode" aria-pressed="false">
+            <img src="assets/icons/night.png" alt="Button for Dark mode">
+          </button>
+
+          <!-- Mobile menu toggle -->
+          <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <img src="assets/icons/menu.png" alt="Button for Menu">
+          </button>
+          <a href="contact.html" class="button button-primary header-contact">Get in Touch</a>
+        </div>
+
+        <!-- Primary navigation -->
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
+          <ul>
+            <li>
+              <a href="index.html">
+                <span class="nav-number" aria-hidden="true">01</span>
+                <span>Home</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="about.html">
+                <span class="nav-number" aria-hidden="true">02</span>
+                <span>About</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="skills.html">
+                <span class="nav-number" aria-hidden="true">03</span>
+                <span>Skills</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="projects.html" aria-current="page">
+                <span class="nav-number" aria-hidden="true">04</span>
+                <span>Projects</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="resume.html">
+                <span class="nav-number" aria-hidden="true">05</span>
+                <span>Resume</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="contact.html">
+                <span class="nav-number" aria-hidden="true">06</span>
+                <span>Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-        <h1>Contact</h1>              <!-- item 1: exactly ONE h1 per page -->
-        <section>...</section>
-    </main>
+    <!-- MAIN CONTENT -->
+    <main class="projects-layout">
+      <!-- HERO SECTION -->
+      <section id="hero-section" class="grid-1 projects-hero" aria-labelledby="hero-heading">
+        <header>
+          <h1 id="hero-heading" class="intro-heading">
+            Get in touch with
+            <span class="heading-accent">Me</span> 
+            <span class="heading-accent">.</span>
+          </h1>
 
-    <footer>...</footer>
+          <a href="#QA-section" class="button button-primary hero-button">
+            Jump to Q&A!
+          </a>
+        </header>
+      </section>
+
+      <!-- DIRECT CONTACT SECTION -->
+      <section id="direct-contact-section" class="grid-1 direct-contact-section" aria-labelledby="direct-contact-heading">
+
+        <!-- Availability information -->
+        <div class="contact-availability">
+          <h2 id="direct-contact-heading" class="contact-label">
+            Direct Channels · Coral Springs, FL
+          </h2>
+
+          <p>
+            Available for Front-End Web Developer and UI/UX
+            Design internships, junior roles, and client web
+            builds. Fluent in English and Spanish.
+          </p>
+        </div>
+
+        <!-- Email address -->
+        <div class="contact-card email-card">
+          <div class="contact-card-content">
+            <h3 class="contact-label">Email Address</h3>
+
+            <a href="mailto:Albany.tafuro@gmail.com"
+              class="contact-value"
+              id="contact-email">
+              Albany.tafuro@gmail.com
+            </a>
+          </div>
+
+          <button type="button" id="copy-email" class="copy-button" aria-label="Copy email address">
+            Copy
+            <span aria-hidden="true">↗</span>
+          </button>
+
+          <span id="copy-status" class="visually-hidden" role="status"></span>
+        </div>
+
+        <!-- GitHub repositories -->
+        <a href="https://github.com/Albany072001" class="contact-card github-card">
+
+          <div class="contact-card-content">
+            <h3 class="contact-label">GitHub Repositories</h3>
+
+            <span class="contact-value">
+              github.com/Albany072001
+            </span>
+          </div>
+          
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+
+    </main> 
+
+    <!-- FOOTER SECTION -->
+    <footer class="site-footer grid-4">
+      <div class="footer-container">
+        <!-- Footer brand and contact information -->
+        <div class="footer-identity">
+          <a href="index.html" class="brand">
+            <span class="brand-logo" aria-hidden="true">AT</span>
+
+            <div class="brand-identity">
+              <span class="brand-name">Albany Tafuro.</span>
+              <span class="brand-title">Coral Springs, FL</span>
+            </div>
+          </a>
+
+          <address class="footer-contact">
+            <a href="mailto:Albany.tafuro@gmail.com">
+              Albany.tafuro@gmail.com
+            </a>
+          </address>
+        </div>
+
+        <!-- Footer navigation -->
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Additional links -->
+        <ul class="footer-resources">
+          <li>
+            <a href="https://github.com/Albany072001">
+              GitHub
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="assets/documents/resume.pdf" download>
+              Resume PDF
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+          <small>
+            &copy; 2026 Albany Tafuro. All rights reserved.
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
     <script src="js/main.js"></script>
-    </body>
+    <script src="js/contact.js"></script>
+  </body> 
 </html>
