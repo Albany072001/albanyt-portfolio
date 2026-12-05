@@ -1,37 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">                                  
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | Albany Tafuro – Front-End Developer</title>          
-  <meta name="description" content="Contact information for Albany Tafuro, a front-end developer and UI/UX designer."> 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Albany Tafuro – Front-End Developer</title>
+    <meta
+      name="description"
+      content="Contact information for Albany Tafuro, a front-end developer and UI/UX designer."
+    />
 
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/pages/contact.css">
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/pages/contact.css" />
 
-  <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Albany Tafuro",
-    "jobTitle": "Front-end developer & UI/UX Designer",
-    "url": "https://albany072001.github.io/albanyt-portfolio/contact.html",
-    "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
-    "sameAs": [
-      "https://github.com/albany072001",
-      "https://www.linkedin.com/in/albany-tafuro-33b622220/"
-    ]
-  }
-  </script>
-</head>
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Albany Tafuro",
+        "jobTitle": "Front-end developer & UI/UX Designer",
+        "url": "https://albany072001.github.io/albanyt-portfolio/contact.html",
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
+        "sameAs": [
+          "https://github.com/albany072001",
+          "https://www.linkedin.com/in/albany-tafuro-33b622220/"
+        ]
+      }
+    </script>
+  </head>
   <body class="page-layout">
     <!-- HEADER SECTION -->
     <header class="site-header">
       <!-- Brand and header controls -->
       <div class="header-container">
-
         <!-- Brand identity -->
         <a href="index.html" class="brand">
           <span class="brand-logo" aria-hidden="true">AT</span>
@@ -45,19 +47,38 @@
         <!-- Header controls -->
         <div class="header-controls">
           <!-- Theme toggle -->
-          <button type="button" id="theme-toggle" class="control-button" aria-label="Dark mode" aria-pressed="false">
-            <img src="assets/icons/night.png" alt="Button for Dark mode">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="control-button"
+            aria-label="Dark mode"
+            aria-pressed="false"
+          >
+            <img src="assets/icons/night.png" alt="Button for Dark mode" />
           </button>
 
           <!-- Mobile menu toggle -->
-          <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
-            <img src="assets/icons/menu.png" alt="Button for Menu">
+          <button
+            type="button"
+            id="menu-toggle"
+            class="control-button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+          >
+            <img src="assets/icons/menu.png" alt="Button for Menu" />
           </button>
-          <a href="contact.html" class="button button-primary header-contact">Get in Touch</a>
+          <a href="contact.html" class="button button-primary header-contact"
+            >Get in Touch</a
+          >
         </div>
 
         <!-- Primary navigation -->
-        <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
+        <nav
+          id="primary-navigation"
+          class="primary-navigation"
+          aria-label="Primary navigation"
+        >
           <ul>
             <li>
               <a href="index.html">
@@ -108,11 +129,15 @@
     <!-- MAIN CONTENT -->
     <main class="projects-layout">
       <!-- HERO SECTION -->
-      <section id="hero-section" class="grid-1 projects-hero" aria-labelledby="hero-heading">
+      <section
+        id="hero-section"
+        class="grid-1 projects-hero"
+        aria-labelledby="hero-heading"
+      >
         <header>
           <h1 id="hero-heading" class="intro-heading">
             Get in touch with
-            <span class="heading-accent">Me</span> 
+            <span class="heading-accent">Me</span>
             <span class="heading-accent">.</span>
           </h1>
 
@@ -123,8 +148,7 @@
       </section>
 
       <!-- DIRECT CONTACT SECTION -->
-      <section id="direct-contact-section" class="grid-1 direct-contact-section" aria-labelledby="direct-contact-heading">
-
+      <section id="direct-contact-section" class="grid-2 direct-contact-section" aria-labelledby="direct-contact-heading">
         <!-- Availability information -->
         <div class="contact-availability">
           <h2 id="direct-contact-heading" class="contact-label">
@@ -132,9 +156,8 @@
           </h2>
 
           <p>
-            Available for Front-End Web Developer and UI/UX
-            Design internships, junior roles, and client web
-            builds. Fluent in English and Spanish.
+            Available for Front-End Web Developer and UI/UX Design internships,
+            junior roles, and client web builds. Fluent in English and Spanish.
           </p>
         </div>
 
@@ -143,9 +166,7 @@
           <div class="contact-card-content">
             <h3 class="contact-label">Email Address</h3>
 
-            <a href="mailto:Albany.tafuro@gmail.com"
-              class="contact-value"
-              id="contact-email">
+            <a href="mailto:Albany.tafuro@gmail.com" class="contact-value" id="contact-email">
               Albany.tafuro@gmail.com
             </a>
           </div>
@@ -160,21 +181,128 @@
 
         <!-- GitHub repositories -->
         <a href="https://github.com/Albany072001" class="contact-card github-card">
-
           <div class="contact-card-content">
             <h3 class="contact-label">GitHub Repositories</h3>
-
-            <span class="contact-value">
-              github.com/Albany072001
-            </span>
+            <span class="contact-value"> github.com/Albany072001 </span>
           </div>
-          
+
           <span class="contact-arrow" aria-hidden="true">↗</span>
         </a>
       </section>
 
+      <!-- CONTACT FORM SECTION -->
+      <section id="form-section" class="grid-1 form-section" aria-labelledby="form-heading">
+        <form id="contact-form" class="contact-form" novalidate>
+          <!-- Inquiry topic selection -->
+          <fieldset class="inquiry-group">
+            <legend class="contact-label">Inquiry Topic</legend>
 
-    </main> 
+            <label class="inquiry-option">
+              <input type="radio" name="topic" value="Internship / Junior Role" required checked/>
+              <span class="inquiry-content">
+                <span class="inquiry-title">Internship / Junior Role</span>
+                <span class="inquiry-description">
+                  Front-End Web Developer or UI/UX Designer opportunity
+                </span>
+              </span>
+            </label>
+
+            <label class="inquiry-option">
+              <input type="radio" name="topic" value="Design-to-Build Project"/>
+              <span class="inquiry-content">
+                <span class="inquiry-title">Design-to-Build Project</span>
+                <span class="inquiry-description">
+                  Figma wireframes to responsive React or HTML/CSS site
+                </span>
+              </span>
+            </label>
+
+            <label class="inquiry-option">
+              <input type="radio" name="topic" value="UI/UX &amp; WCAG Redesign"/>
+              <span class="inquiry-content">
+                <span class="inquiry-title">UI/UX &amp; WCAG Redesign</span>
+                <span class="inquiry-description">
+                  Interface modernization, wireframing, or accessibility
+                  guidelines
+                </span>
+              </span>
+            </label>
+
+            <label class="inquiry-option">
+              <input type="radio" name="topic" value="Hackathon / Collaboration"/>
+              <span class="inquiry-content">
+                <span class="inquiry-title">Hackathon / Collaboration</span>
+                <span class="inquiry-description">
+                  Team builds, networking, or general hello!!!
+                </span>
+              </span>
+            </label>
+
+            <!-- Inquiry topic validation error -->
+            <span id="topic-error" class="error-message" aria-live="polite"></span>
+          </fieldset>
+
+          <!-- Name -->
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Hiring Manager / Client" 
+              autocomplete="name" aria-describedby="name-error"
+              required/>
+            <span id="name-error" class="error-message" aria-live="polite"></span>
+          </div>
+
+          <!-- Email address -->
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="name@company.com" autocomplete="email"
+              aria-describedby="email-error"
+              required/>
+            <span id="email-error" class="error-message" aria-live="polite"></span>
+          </div>
+
+          <!-- Company or team -->
+          <div class="form-group">
+            <label for="company">
+              Company or Team
+              <span class="optional-label">(Optional)</span>
+            </label>
+            <input type="text" id="company" name="company" placeholder="Company Name" autocomplete="organization"/>
+          </div>
+
+          <!-- Project details -->
+          <div class="form-group">
+            <div class="form-label-row">
+              <label for="message">Role or Project Details *</label>
+              <span id="character-count" class="character-count">
+                0 chars
+              </span>
+            </div>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              maxlength="3000"
+              aria-describedby="message-error"
+              placeholder="Tell me about the internship, junior role, or website project..."
+              required>
+            </textarea>
+            <span id="message-error" class="error-message" aria-live="polite"></span>
+          </div>
+
+          <!-- Form validation button -->
+          <button type="submit" class="button button-primary" id="submit-button" aria-label="Validate and continue to send form">
+            Validate &amp; Continue
+          </button>
+
+          <!-- Form validation feedback -->
+          <div id="form-response" class="form-response" role="status" aria-live="polite"></div>
+
+          <noscript>
+            <p>JavaScript must be enabled to validate this form.</p>
+          </noscript>
+        </form>
+      </section>
+    </main>
 
     <!-- FOOTER SECTION -->
     <footer class="site-footer grid-4">
@@ -228,9 +356,7 @@
 
         <!-- Copyright -->
         <div class="footer-bottom">
-          <small>
-            &copy; 2026 Albany Tafuro. All rights reserved.
-          </small>
+          <small> &copy; 2026 Albany Tafuro. All rights reserved. </small>
         </div>
       </div>
     </footer>
@@ -238,5 +364,5 @@
     <!-- JAVASCRIPT -->
     <script src="js/main.js"></script>
     <script src="js/contact.js"></script>
-  </body> 
+  </body>
 </html>
