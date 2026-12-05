@@ -1,17 +1,16 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact | Albany Tafuro – Front-End Developer</title>
     <meta
       name="description"
-      content="Contact information for Albany Tafuro, a front-end developer and UI/UX designer."
-    />
+      content="Contact information for Albany Tafuro, a front-end developer and UI/UX designer.">
 
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/pages/contact.css" />
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/contact.css">
 
     <!-- JSON-LD -->
     <script type="application/ld+json">
@@ -48,12 +47,12 @@
         <div class="header-controls">
           <!-- Theme toggle -->
           <button type="button" id="theme-toggle" class="control-button" aria-label="Dark mode" aria-pressed="false">
-            <img src="assets/icons/night.png" alt="Button for Dark mode"/>
+            <img src="assets/icons/night.png" alt="Button for Dark mode">
           </button>
 
           <!-- Mobile menu toggle -->
           <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
-            <img src="assets/icons/menu.png" alt="Button for Menu"/>
+            <img src="assets/icons/menu.png" alt="Button for Menu">
           </button>
           <a href="contact.html" class="button button-primary header-contact">Get in Touch</a>
         </div>
@@ -169,13 +168,14 @@
 
       <!-- CONTACT FORM SECTION -->
       <section id="form-section" class="grid-1 form-section" aria-labelledby="form-heading">
+        <h2 id="form-heading" class="visually-hidden">Contact Form</h2>
         <form id="contact-form" class="contact-form" novalidate>
           <!-- Inquiry topic selection -->
           <fieldset class="inquiry-group">
             <legend class="contact-label">Inquiry Topic</legend>
 
             <label class="inquiry-option">
-              <input type="radio" name="topic" value="Internship / Junior Role" required checked/>
+              <input type="radio" name="topic" value="Internship / Junior Role" required checked>
               <span class="inquiry-content">
                 <span class="inquiry-title">Internship / Junior Role</span>
                 <span class="inquiry-description">
@@ -185,7 +185,7 @@
             </label>
 
             <label class="inquiry-option">
-              <input type="radio" name="topic" value="Design-to-Build Project"/>
+              <input type="radio" name="topic" value="Design-to-Build Project">
               <span class="inquiry-content">
                 <span class="inquiry-title">Design-to-Build Project</span>
                 <span class="inquiry-description">
@@ -195,7 +195,7 @@
             </label>
 
             <label class="inquiry-option">
-              <input type="radio" name="topic" value="UI/UX &amp; WCAG Redesign"/>
+              <input type="radio" name="topic" value="UI/UX &amp; WCAG Redesign">
               <span class="inquiry-content">
                 <span class="inquiry-title">UI/UX &amp; WCAG Redesign</span>
                 <span class="inquiry-description">
@@ -206,7 +206,7 @@
             </label>
 
             <label class="inquiry-option">
-              <input type="radio" name="topic" value="Hackathon / Collaboration"/>
+              <input type="radio" name="topic" value="Hackathon / Collaboration">
               <span class="inquiry-content">
                 <span class="inquiry-title">Hackathon / Collaboration</span>
                 <span class="inquiry-description">
@@ -224,7 +224,7 @@
             <label for="name">Your Name *</label>
             <input type="text" id="name" name="name" placeholder="Hiring Manager / Client" 
               autocomplete="name" aria-describedby="name-error"
-              required/>
+              required>
             <span id="name-error" class="error-message" aria-live="polite"></span>
           </div>
 
@@ -233,7 +233,7 @@
             <label for="email">Email Address *</label>
             <input type="email" id="email" name="email" placeholder="name@company.com" autocomplete="email"
               aria-describedby="email-error"
-              required/>
+              required>
             <span id="email-error" class="error-message" aria-live="polite"></span>
           </div>
 
@@ -243,7 +243,7 @@
               Company or Team
               <span class="optional-label">(Optional)</span>
             </label>
-            <input type="text" id="company" name="company" placeholder="Company Name" autocomplete="organization"/>
+            <input type="text" id="company" name="company" placeholder="Company Name" autocomplete="organization">
           </div>
 
           <!-- Project details -->
