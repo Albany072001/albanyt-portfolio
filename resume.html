@@ -1,42 +1,702 @@
 <!DOCTYPE html>
-<html lang="en">                                  
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Resume | Albany Tafuro</title>          
-  <meta name="description" content="Resume of Albany Tafuro, a front-end developer and UI/UX designer."> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resume | Albany Tafuro</title>
+    <meta name="description" content="Resume of Albany Tafuro, a front-end developer and UI/UX designer.">
 
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/pages/resume.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/resume.css">
 
-  <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Albany Tafuro",
-    "jobTitle": "Front-end developer & UI/UX Designer",
-    "url": "https://albany072001.github.io/albanyt-portfolio/resume.html",
-    "knowsAbout": ["HTML", "CSS", "JavaScript", "Accessibility", "Figma"],
-    "sameAs": [
-      "https://github.com/albany072001",
-      "https://www.linkedin.com/in/albany-tafuro-33b622220/"
-    ]
-  }
-  </script>
-</head>
-    <body>
-    <header>
-        <nav aria-label="Main">...</nav>
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Albany Tafuro",
+        "jobTitle": "Front-end developer & UI/UX Designer",
+        "url": "https://albany072001.github.io/albanyt-portfolio/resume.html",
+        "knowsAbout": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Accessibility",
+          "Figma"
+        ],
+        "sameAs": [
+          "https://github.com/albany072001",
+          "https://www.linkedin.com/in/albany-tafuro-33b622220/"
+        ]
+      }
+    </script>
+  </head>
+  <body class="page-layout">
+    <!-- HEADER SECTION -->
+    <header class="site-header">
+      <!-- Brand and header controls -->
+      <div class="header-container">
+        <!-- Brand identity -->
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">AT</span>
+
+          <div class="brand-identity">
+            <span class="brand-name">Albany Tafuro.</span>
+            <span class="brand-title">Front-End · UI/UX</span>
+          </div>
+        </a>
+
+        <!-- Header controls -->
+        <div class="header-controls">
+          <!-- Theme toggle -->
+          <button type="button" id="theme-toggle" class="control-button" aria-label="Dark mode" aria-pressed="false">
+            <img src="assets/icons/night.png" alt="Button for Dark mode"/>
+          </button>
+
+          <!-- Mobile menu toggle -->
+          <button type="button" id="menu-toggle" class="control-button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <img src="assets/icons/menu.png" alt="Button for Menu"/>
+          </button>
+          <a href="contact.html" class="button button-primary header-contact">Get in Touch</a>
+        </div>
+
+        <!-- Primary navigation -->
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
+          <ul>
+            <li>
+              <a href="index.html">
+                <span class="nav-number" aria-hidden="true">01</span>
+                <span>Home</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="about.html">
+                <span class="nav-number" aria-hidden="true">02</span>
+                <span>About</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="skills.html">
+                <span class="nav-number" aria-hidden="true">03</span>
+                <span>Skills</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="projects.html">
+                <span class="nav-number" aria-hidden="true">04</span>
+                <span>Projects</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="resume.html" aria-current="page">
+                <span class="nav-number" aria-hidden="true">05</span>
+                <span>Resume</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="contact.html">
+                <span class="nav-number" aria-hidden="true">06</span>
+                <span>Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-        <h1>Resume</h1>              <!-- item 1: exactly ONE h1 per page -->
-        <section>...</section>
+    <!-- MAIN CONTENT -->
+    <main class="resume-layout">
+
+      <!-- HERO SECTION -->
+      <section id="hero-section" class="grid-1 resume-hero" aria-labelledby="hero-heading">
+        <header class="resume-hero-header">
+          <h1 id="hero-heading" class="resume-hero-heading">
+            Resume<span class="heading-accent">.</span>
+          </h1>
+
+          <div class="resume-actions">
+            <a href="./assets/albany-tafuro-resume.pdf" class="btn btn-primary" download>
+              Download Original PDF
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="print-resume">
+              Print
+            </button>
+          </div>
+        </header>
+      </section>
+
+      <!-- RESUME SECTION -->
+      <section id="resume-section" class="grid-2 resume-section" aria-label="Resume details">
+        <article class="resume-container">
+          <header class="resume-header">
+            <div class="resume-header-grid resume-identity">
+              <p class="resume-eyebrow">Curriculum Vitae</p>
+              <h2 class="resume-name">
+                Albany Tafuro <span class="heading-accent">.</span>
+              </h2>
+
+              <p class="resume-position">
+                Front-End Web Developer · UI/UX Designer
+              </p>
+
+              <!-- PROFILE -->
+              <section class="resume-profile" aria-labelledby="profile-heading">
+
+                <h3 id="profile-heading" class="resume-section-heading">
+                  <span aria-hidden="true">01 · </span>
+                  Profile
+                </h3>
+                <p>
+                  Web developer finishing a Bachelor of Applied
+                  Science in Web Development, with front-end
+                  experience from a development internship,
+                  24-hour hackathons, and client work.
+                  I take Figma wireframes and turn them into
+                  responsive, accessible interfaces — HTML,
+                  CSS, JavaScript, PHP, and MySQL underneath;
+                  React, Next.js, and Tailwind on top.
+                </p>
+              </section>
+            </div>
+          </header>
+
+          <!-- RESUME BODY -->
+          <div class="resume-body" grid-3>
+
+            <!-- PRIMARY COLUMN -->
+            <div class="resume-primary">
+
+              <!-- PROFESSIONAL EXPERIENCE -->
+              <section class="resume-experience" aria-labelledby="experience-heading">
+
+                <h3 id="experience-heading" class="resume-section-heading">
+                  <span aria-hidden="true">02 · </span>
+                  Experience
+                </h3>
+
+                <!-- 4S GRAPHICS -->
+                <article class="experience-item">
+
+                  <header class="experience-header">
+
+                    <div>
+                      <h4>UX / UI Designer — Contract</h4>
+                      <p class="experience-company">
+                        4S Graphics Inc
+                      </p>
+                    </div>
+
+                    <p class="resume-date">
+                      <time datetime="2026-10">Oct 2026</time>
+                      –
+                      <time datetime="2026-11">Nov 2026</time>
+                    </p>
+                  </header>
+
+                  <ul class="experience-responsibilities">
+                    <li>
+                      Redesigned the company website layout in
+                      Figma with wireframes and high-fidelity
+                      mockups that modernized the site's look,
+                      feel, and navigation.
+                    </li>
+
+                    <li>
+                      Applied established UX/UI principles —
+                      visual hierarchy, consistency, and responsive
+                      grids — for an intuitive cross-device
+                      experience.
+                    </li>
+
+                    <li>
+                      Authored the WCAG accessibility guidelines
+                      governing the redesign: color contrast ratios,
+                      readable typography, and clear interactive
+                      elements.
+                    </li>
+
+                    <li>
+                      Partnered directly with stakeholders on
+                      layout requirements, color palette,
+                      typography, and brand-aligned content.
+                    </li>
+
+                    <li>
+                      Translated brand guidelines and stakeholder
+                      feedback into developer-ready final
+                      specifications.
+                    </li>
+                  </ul>
+
+                  <ul class="resume-tags" aria-label="Skills used at 4S Graphics">
+                    <li>Figma</li>
+                    <li>Wireframing</li>
+                    <li>UI Design</li>
+                    <li>WCAG Accessibility</li>
+                    <li>Design Handoff</li>
+                  </ul>
+                </article>
+
+                <!-- VOXITEC -->
+                <article class="experience-item">
+
+                  <header class="experience-header">
+
+                    <div>
+                      <h4>Frontend Developer Intern</h4>
+                      <p class="experience-company">
+                        Voxitec
+                      </p>
+                    </div>
+
+                    <p class="resume-date">
+                      <time datetime="2026-01">Jan 2026</time>
+                      –
+                      <time datetime="2026-07">Jul 2026</time>
+                    </p>
+                  </header>
+
+                  <ul class="experience-responsibilities">
+                    <li>
+                      Implemented Figma wireframes as responsive
+                      web pages in Next.js, React, TypeScript,
+                      and Tailwind CSS following established
+                      UX/UI guidelines.
+                    </li>
+
+                    <li>
+                      Applied design and stakeholder feedback
+                      iteratively to refine layouts,
+                      responsiveness, and cross-device usability.
+                    </li>
+
+                    <li>
+                      Collaborated closely with development and
+                      design teams to align front-end
+                      implementation with project specs and
+                      design standards.
+                    </li>
+
+                    <li>
+                      Built reusable component-based interfaces
+                      with an emphasis on maintainability,
+                      scalability, and performance optimization.
+                    </li>
+                  </ul>
+
+                  <ul class="resume-tags" aria-label="Skills used at Voxitec">
+                    <li>React</li>
+                    <li>Next.js</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind CSS</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Figma</li>
+                  </ul>
+                </article>
+              </section>
+
+              <!-- SELECTED PROJECTS -->
+              <section class="resume-projects" aria-labelledby="selected-work-heading">
+
+                <h3 id="selected-work-heading" class="resume-section-heading">
+                  <span aria-hidden="true">03 · </span>
+                  Selected Work Index
+                </h3>
+
+                <!-- PROJECT 01 -->
+                <article class="resume-project">
+
+                  <header class="resume-project-header">
+                    <h4>The Same House, A New Look</h4>
+                    <time datetime="2026" class="resume-date">2026</time>
+                  </header>
+
+                  <p class="resume-project-category">
+                    CSS Zen Garden · Illustrated Three-Chapter
+                    Scroll Story
+                  </p>
+
+                  <p class="resume-project-description">
+                    Restyled the unchanged CSS Zen Garden HTML
+                    into an illustrated three-chapter storybook
+                    driven purely by CSS scroll timelines and
+                    hand-drawn layered SVGs — with zero JavaScript.
+                  </p>
+
+                  <ul class="resume-tags" aria-label="Project technologies">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>SVG</li>
+                    <li>CSS Scroll Timelines</li>
+                    <li>Figma</li>
+                  </ul>
+
+                  <div class="resume-project-links">
+                    <!-- Insert live and repository URLs -->
+                    <a href="#" aria-label="View The Same House, A New Look live">
+                      Live <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="#" aria-label="View The Same House, A New Look code">
+                      Code <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PROJECT 02 -->
+                <article class="resume-project">
+
+                  <header class="resume-project-header">
+                    <h4>Panacean Med Spa</h4>
+                    <time datetime="2026" class="resume-date">2026</time>
+                  </header>
+
+                  <p class="resume-project-category">
+                    Website Redesign · End-to-End Design to Build
+                  </p>
+
+                  <p class="resume-project-description">
+                    Partnered directly with the business owner
+                    to redesign and ship a modern clinical
+                    med-spa web experience — moving from
+                    iterative Figma wireframes to a responsive
+                    React, Vite, and Tailwind CSS build.
+                  </p>
+
+                  <ul class="resume-tags" aria-label="Project technologies">
+                    <li>Figma</li>
+                    <li>React</li>
+                    <li>Vite</li>
+                    <li>Tailwind CSS</li>
+                    <li>Wireframing</li>
+                  </ul>
+
+                  <div class="resume-project-links">
+                    <a href="#" aria-label="View Panacean Med Spa live">
+                      Live <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="#" aria-label="View Panacean Med Spa code">
+                      Code <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PROJECT 03 -->
+                <article class="resume-project">
+
+                  <header class="resume-project-header">
+                    <h4>Patient Dashboard Simulator</h4>
+                    <time datetime="2025" class="resume-date">2025</time>
+                  </header>
+
+                  <p class="resume-project-category">
+                    Interactive Healthcare Interface ·
+                    Live API-Driven Build
+                  </p>
+
+                  <p class="resume-project-description">
+                    Recreated a clinical Adobe XD specification
+                    as an interactive, API-driven patient
+                    telemetry dashboard rendering live external
+                    health records and vital trends across
+                    screen sizes.
+                  </p>
+
+                  <ul class="resume-tags" aria-label="Project technologies">
+                    <li>JavaScript</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>REST APIs</li>
+                    <li>Adobe XD</li>
+                  </ul>
+
+                  <div class="resume-project-links">
+                    <a href="#" aria-label="View Patient Dashboard Simulator live">
+                      Live <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="#" aria-label="View Patient Dashboard Simulator code">
+                      Code <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PROJECT 04 -->
+                <article class="resume-project">
+
+                  <header class="resume-project-header">
+                    <h4>Digital Time Capsule</h4>
+                    <time datetime="2025" class="resume-date">2025</time>
+                  </header>
+
+                  <p class="resume-project-category">
+                    Pluto Hacks 2025 · 24-Hour Hackathon ·
+                    Broward College
+                  </p>
+
+                  <p class="resume-project-description">
+                    Designed and built the front-end interface
+                    for a full-stack digital memory vault
+                    shipped in 24 hours at Pluto Hacks 2025,
+                    complete with multimedia uploads and a
+                    server-side PHP/MySQL date lock.
+                  </p>
+
+                  <ul class="resume-tags" aria-label="Project technologies">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>Figma</li>
+                  </ul>
+
+                  <div class="resume-project-links">
+                    <a href="#" aria-label="View Digital Time Capsule code">
+                      Code <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+              </section>
+            </div>
+
+            <!-- SECONDARY COLUMN -->
+            <div class="resume-secondary">
+
+              <!-- TOOLKIT -->
+              <section class="resume-card" aria-labelledby="toolkit-heading">
+
+                <h3 id="toolkit-heading" class="resume-section-heading">
+                  Toolkit
+                </h3>
+
+                <dl class="toolkit-list">
+
+                  <div class="toolkit-group">
+                    <dt>Languages</dt>
+                    <dd>
+                      HTML · CSS · JavaScript · TypeScript ·
+                      PHP · Python · MySQL
+                    </dd>
+                  </div>
+
+                  <div class="toolkit-group">
+                    <dt>Frameworks &amp; Data</dt>
+                    <dd>
+                      React · Next.js · Tailwind CSS · Vite ·
+                      jQuery · AJAX / JSON · REST APIs
+                    </dd>
+                  </div>
+
+                  <div class="toolkit-group">
+                    <dt>UI / UX</dt>
+                    <dd>
+                      Figma · Wireframing · UI Design ·
+                      Responsive Design · WCAG Accessibility
+                    </dd>
+                  </div>
+
+                  <div class="toolkit-group">
+                    <dt>Tools</dt>
+                    <dd>
+                      GitHub · VS Code · Jira · Microsoft Office ·
+                      Adobe Acrobat · CRM Systems
+                    </dd>
+                  </div>
+                </dl>
+              </section>
+
+              <!-- EDUCATION -->
+              <section class="resume-card" aria-labelledby="education-heading">
+
+                <h3 id="education-heading" class="resume-section-heading">
+                  Education
+                </h3>
+
+                <div class="education-item">
+
+                  <h4>Bachelor of Applied Science (BAS)</h4>
+
+                  <p>
+                    Major: Information Technology ·
+                    Concentration: Web Development
+                  </p>
+
+                  <p class="education-institution">
+                    Broward College · Davie, FL
+                  </p>
+
+                  <p class="education-date">
+                    Expected
+                    <time datetime="2028-05">May 2028</time>
+                  </p>
+                </div>
+
+                <div class="education-item">
+
+                  <h4>
+                    Technical Certificate — Graphic Design Support
+                  </h4>
+
+                  <p class="education-institution">
+                    Broward College · Davie, FL
+                  </p>
+
+                  <p class="education-date">
+                    Expected
+                    <time datetime="2028-06">June 2028</time>
+                  </p>
+                </div>
+
+                <div class="education-item">
+
+                  <h4>Associate of Arts — Business Administration</h4>
+
+                  <p class="education-institution">
+                    Broward College · Davie, FL ·
+                    <time datetime="2024-05">May 2024</time>
+                  </p>
+                </div>
+              </section>
+
+              <!-- CERTIFICATIONS AND LANGUAGES -->
+              <section class="resume-card" aria-labelledby="certifications-heading">
+
+                <h3 id="certifications-heading" class="resume-section-heading">
+                  Certifications
+                </h3>
+
+                <div class="certification-item">
+                  <h4>Florida Recognize Soft Skills Credential</h4>
+
+                  <p class="resume-date">
+                    Issued
+                    <time datetime="2026-03-09">
+                      March 9, 2026
+                    </time>
+                  </p>
+                </div>
+              </section>
+
+              <!-- BEYOND THE EDITOR -->
+              <section class="resume-card" aria-labelledby="activities-heading">
+
+                <header class="resume-card-header">
+
+                  <h3 id="activities-heading" class="resume-section-heading">
+                    Beyond the Editor
+                  </h3>
+
+                  <time datetime="2026" class="resume-date">2026</time>
+                </header>
+
+                <h4>DEF CON 34 · Las Vegas, NV</h4>
+
+                <ul class="activity-list">
+                  <li>
+                    Hands-on cybersecurity workshops focused
+                    on ethical hacking and emerging technologies.
+                  </li>
+
+                  <li>
+                    Explored security tools and methodologies
+                    in authorized environments; hardware
+                    assembly and soldering.
+                  </li>
+                </ul>
+              </section>
+
+              <!-- SOFT SKILLS -->
+              <section class="resume-card" aria-labelledby="soft-skills-heading">
+
+                <h3 id="soft-skills-heading" class="resume-section-heading">
+                  How I Work
+                </h3>
+
+                <ul class="resume-tags">
+                  <li>Client Communication</li>
+                  <li>Stakeholder Consultation</li>
+                  <li>Workflow Coordination</li>
+                  <li>Team Collaboration</li>
+                  <li>WCAG Documentation</li>
+                  <li>Confidential Data Stewardship</li>
+                  <li>Training &amp; Onboarding</li>
+                  <li>Data Organization</li>
+                  <li>Fast Learner</li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </article>
+      </section>
     </main>
 
-    <footer>...</footer>
+    <!-- FOOTER SECTION -->
+    <footer class="site-footer grid-4">
+      <div class="footer-container">
+        <!-- Footer brand and contact information -->
+        <div class="footer-identity">
+          <a href="index.html" class="brand">
+            <span class="brand-logo" aria-hidden="true">AT</span>
+
+            <div class="brand-identity">
+              <span class="brand-name">Albany Tafuro.</span>
+              <span class="brand-title">Coral Springs, FL</span>
+            </div>
+          </a>
+
+          <address class="footer-contact">
+            <a href="mailto:Albany.tafuro@gmail.com">
+              Albany.tafuro@gmail.com
+            </a>
+          </address>
+        </div>
+
+        <!-- Footer navigation -->
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Additional links -->
+        <ul class="footer-resources">
+          <li>
+            <a href="https://github.com/Albany072001">
+              GitHub
+              <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="assets/documents/resume.pdf" download>
+              Resume PDF
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+          <small> &copy; 2026 Albany Tafuro. All rights reserved. </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
     <script src="js/main.js"></script>
-    </body>
+  </body>
 </html>
