@@ -2,7 +2,6 @@
   MAIN GRID
 ================*/
 
-
 /* PAGE LAYOUT */
 .resume-layout {
   display: grid;
@@ -562,5 +561,31 @@
 
   .resume-card {
     padding: var(--space-6);
+  }
+}
+
+/* =============
+  MEDIA PRINT 
+================*/
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  .resume-container,
+  .resume-container * {
+    visibility: visible !important;
+  }
+
+  .resume-container {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    max-width: none !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
   }
 }

@@ -131,11 +131,11 @@
         <!-- Category filter controls -->
         <div id="works-filters" class="works-filters" role="group" aria-label="Filter projects">
           <button type="button" id="filter-all" class="works-filter" data-category="all" aria-pressed="true" aria-controls="works-cards">
-            All Work (4)
+            All Work (5)
           </button>
 
           <button type="button" id="filter-css" class="works-filter" data-category="css-illustration" aria-pressed="false" aria-controls="works-cards">
-            CSS &amp; Illustration (1)
+            CSS &amp; Illustration (2)
           </button>
 
           <button type="button" id="filter-ui-ux" class="works-filter" data-category="ui-ux-django" aria-pressed="false" aria-controls="works-cards">
@@ -151,234 +151,292 @@
 
         <!-- Featured project grid -->
         <div id="works-cards" class="project-grid">
-        <!-- Project 01: CSS Zen Garden -->
-        <article id="zen-garden" class="project-card" data-category="css-illustration">
-          <!-- Project image -->
-          <div class="project-image-container">
-            <img
-              class="project-image"
-              src="assets/img/zen-garden.png"
-              alt="Laptop displaying the illustrated CSS Zen Garden website"
-              loading="lazy"
-            >
-            <span class="project-badge">
-              01 · CSS &amp; Illustration
-            </span>
-          </div>
-
-          <!-- Project information -->
-          <div class="project-content">
-            <div class="project-meta">
-              <p>CSS Zen Garden · Illustrated Three-Chapter Scroll Story</p>
-              <time datetime="2026">2026</time>
+          <!-- Project 01: CSS Zen Garden -->
+          <article id="zen-garden" class="project-card" data-category="css-illustration">
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="assets/img/zen-garden.png"
+                alt="Laptop displaying the illustrated CSS Zen Garden website"
+                loading="lazy"
+              >
+              <span class="project-badge">
+                01 · CSS &amp; Illustration
+              </span>
             </div>
 
-            <h3 class="project-title">
-              The Same House, A New Look
-            </h3>
-
-            <p class="project-description">
-              Restyled the unchanged CSS Zen Garden HTML into
-              an illustrated three-chapter storybook driven
-              purely by CSS scroll timelines and hand-drawn
-              layered SVGs — with zero JavaScript.
-            </p>
-
-            <footer class="project-card-footer">
-              <!-- Technologies -->
-              <ul class="project-tags" aria-label="Technologies used">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>SVG</li>
-                <li>CSS Scroll Timelines</li>
-              </ul>
-
-              <!-- Project links -->
-              <div class="project-actions">
-                <a href="https://github.com/Albany072001/csszengarden">
-                  Code
-                  <span aria-hidden="true">↗</span>
-                </a>
-
-                <a href="https://albany072001.github.io/csszengarden/" target="_blank" rel="noopener noreferrer">
-                  Live Demo
-                  <span aria-hidden="true">↗</span>
-                </a>
+            <!-- Project information -->
+            <div class="project-content">
+              <div class="project-meta">
+                <p>CSS Zen Garden · Illustrated Three-Chapter Scroll Story</p>
+                <time datetime="2026">2026</time>
               </div>
-            </footer>
-          </div>
-        </article>
 
-        <!-- Project 02: Panacean Med Spa -->
-        <article id="panacean-med-spa" class="project-card" data-category="ui-ux-django">
-          <!-- Project image -->
-          <div class="project-image-container">
-            <img
-              class="project-image"
-              src="assets/img/panacean-med-spa.png"
-              alt="Desktop and tablet mockups of the Panacean Med Spa redesign"
-              loading="lazy"
-            >
-            <span class="project-badge">
-              02 · UI/UX &amp; Django
-            </span>
-          </div>
+              <h3 class="project-title">
+                The Same House, A New Look
+              </h3>
 
-          <!-- Project information -->
-          <div class="project-content">
-            <div class="project-meta">
-              <p>Website Redesign Prototype · End-to-End Design to Build</p>
-              <time datetime="2026">2026</time>
+              <p class="project-description">
+                Restyled the unchanged CSS Zen Garden HTML into
+                an illustrated three-chapter storybook driven
+                purely by CSS scroll timelines and hand-drawn
+                layered SVGs — with zero JavaScript.
+              </p>
+
+              <footer class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>SVG</li>
+                  <li>CSS Scroll Timelines</li>
+                </ul>
+
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="https://github.com/Albany072001/csszengarden">
+                    Code
+                    <span aria-hidden="true">↗</span>
+                  </a>
+
+                  <a href="https://albany072001.github.io/csszengarden/" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 02: Panacean Med Spa -->
+          <article id="panacean-med-spa" class="project-card" data-category="ui-ux-django">
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="assets/img/panacean-med-spa.png"
+                alt="Desktop and tablet mockups of the Panacean Med Spa redesign"
+                loading="lazy"
+              >
+              <span class="project-badge">
+                02 · UI/UX &amp; Django
+              </span>
             </div>
 
-            <h3 class="project-title">
-              Panacean Med Spa
-            </h3>
-
-            <p class="project-description">
-              Collaborated directly with the business owner to design and
-              prototype a modern clinical med-spa web experience using Figma,
-              React, and Vite. Currently developing the production-ready
-              web application using HTML, CSS, JavaScript, and Django (Python).
-            </p>
-
-            <footer class="project-card-footer">
-              <!-- Technologies -->
-              <ul class="project-tags" aria-label="Technologies used">
-                <li>Figma</li>
-                <li>Python</li>
-                <li>Django</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-              </ul>
-
-              <!-- Project links -->
-              <div class="project-actions">
-                <a href="https://github.com/Albany072001/PanaceaMedicalSpaWebsite">
-                  Code
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/Albany072001/PanaceaMedicalSpaWebsite" target="_blank" rel="noopener noreferrer">
-                  Live Demo
-                  <span aria-hidden="true">↗</span>
-                </a>
+            <!-- Project information -->
+            <div class="project-content">
+              <div class="project-meta">
+                <p>Website Redesign Prototype · End-to-End Design to Build</p>
+                <time datetime="2026">2026</time>
               </div>
-            </footer>
-          </div>
-        </article>
 
-        <!-- Project 03: Patient Dashboard -->
-        <article id="patient-dashboard" class="project-card" data-category="fullstack">
-          <!-- Project image -->
-          <div class="project-image-container">
-            <img
-              class="project-image"
-              src="assets/img/patient-dashboard.png"
-              alt="Desktop and tablet mockups of the Patient Dashboard Simulator"
-              loading="lazy"
-            >
-            <span class="project-badge">
-              03 · API &amp; Full-Stack
-            </span>
-          </div>
+              <h3 class="project-title">
+                Panacean Med Spa
+              </h3>
 
-          <!-- Project information -->
-          <div class="project-content">
-            <div class="project-meta">
-              <p>API &amp; Full-Stack Development · End-to-End Implementation</p>
-              <time datetime="2026">2026</time>
+              <p class="project-description">
+                Collaborated directly with the business owner to design and
+                prototype a modern clinical med-spa web experience using Figma,
+                React, and Vite. Currently developing the production-ready
+                web application using HTML, CSS, JavaScript, and Django (Python).
+              </p>
+
+              <footer class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>Figma</li>
+                  <li>Python</li>
+                  <li>Django</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="https://github.com/Albany072001/PanaceaMedicalSpaWebsite">
+                    Code
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://github.com/Albany072001/PanaceaMedicalSpaWebsite" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 03: Patient Dashboard -->
+          <article id="patient-dashboard" class="project-card" data-category="fullstack">
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="assets/img/patient-dashboard.png"
+                alt="Desktop and tablet mockups of the Patient Dashboard Simulator"
+                loading="lazy"
+              >
+              <span class="project-badge">
+                03 · API &amp; Full-Stack
+              </span>
             </div>
 
-            <h3 class="project-title">
-              Patient Dashboard Simulator
-            </h3>
-
-            <p class="project-description">
-              Recreated a clinical Adobe XD specification as an interactive, API-driven patient
-              telemetry dashboard rendering live external health records and vital trends across
-              screen sizes.
-            </p>
-
-            <footer class="project-card-footer">
-              <!-- Technologies -->
-              <ul class="project-tags" aria-label="Technologies used">
-                <li>JavaScript</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>REST API</li>
-                <li>Adobe XD</li>
-              </ul>
-
-              <!-- Project links -->
-              <div class="project-actions">
-                <a href="https://github.com/Albany072001/patient-dashboard">
-                  Code
-                  <span aria-hidden="true">↗</span>
-                </a>
-
-                <a href="https://albany072001.github.io/patient-dashboard/" target="_blank" rel="noopener noreferrer">
-                  Live Demo
-                  <span aria-hidden="true">↗</span>
-                </a>
+            <!-- Project information -->
+            <div class="project-content">
+              <div class="project-meta">
+                <p>API &amp; Full-Stack Development · End-to-End Implementation</p>
+                <time datetime="2026">2026</time>
               </div>
-            </footer>
-          </div>
-        </article>
 
-        <!-- Project 04: Digital Time Capsule -->
-        <article id="digital-time-capsule" class="project-card" data-category="fullstack">
-          <!-- Project image -->
-          <div class="project-image-container">
-            <img
-              class="project-image"
-              src="assets/img/digital-capsule.png"
-              alt="Desktop and tablet mockups of the Digital Capsule Hackathon project"
-              loading="lazy"
-            >
-            <span class="project-badge">
-              04 · Wireframing &amp; Front-End Lead
-            </span>
-          </div>
+              <h3 class="project-title">
+                Patient Dashboard Simulator
+              </h3>
 
-          <!-- Project information -->
-          <div class="project-content">
-            <div class="project-meta">
-              <p>Pluto Hacks 2025 · 24-hour Hackathon · Broward College</p>
-              <time datetime="2025">2025</time>
+              <p class="project-description">
+                Recreated a clinical Adobe XD specification as an interactive, API-driven patient
+                telemetry dashboard rendering live external health records and vital trends across
+                screen sizes.
+              </p>
+
+              <footer class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>JavaScript</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>REST API</li>
+                  <li>Adobe XD</li>
+                </ul>
+
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="https://github.com/Albany072001/patient-dashboard">
+                    Code
+                    <span aria-hidden="true">↗</span>
+                  </a>
+
+                  <a href="https://albany072001.github.io/patient-dashboard/" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 04: Digital Time Capsule -->
+          <article id="digital-time-capsule" class="project-card" data-category="fullstack">
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="assets/img/digital-capsule.png"
+                alt="Desktop and tablet mockups of the Digital Capsule Hackathon project"
+                loading="lazy"
+              >
+              <span class="project-badge">
+                04 · Wireframing &amp; Front-End Lead
+              </span>
             </div>
 
-            <h3 class="project-title">
-              Digital Time Capsule
-            </h3>
-
-            <p class="project-description">
-              Designed and built the front-end interface for a full-stack digital memory vault
-              shipped in 24 hours at Pluto Hacks 2025, complete with multimedia uploads and a
-              server-side PHP/MySQL date lock.
-            </p>
-
-            <footer class="project-card-footer">
-              <!-- Technologies -->
-              <ul class="project-tags" aria-label="Technologies used">
-                <li>JavaScript</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>PHP</li>
-                <li>MySQL</li>
-                <li>Wireframing</li>
-              </ul>
-
-              <!-- Project links -->
-              <div class="project-actions">
-                <a href="https://github.com/gusir22/PlutoHacks2025" target="_blank" rel="noopener noreferrer">
-                  Code
-                  <span aria-hidden="true">↗</span>
-                </a>
+            <!-- Project information -->
+            <div class="project-content">
+              <div class="project-meta">
+                <p>Pluto Hacks 2025 · 24-hour Hackathon · Broward College</p>
+                <time datetime="2025">2025</time>
               </div>
-            </footer>
-          </div>
-        </article>
+
+              <h3 class="project-title">
+                Digital Time Capsule
+              </h3>
+
+              <p class="project-description">
+                Designed and built the front-end interface for a full-stack digital memory vault
+                shipped in 24 hours at Pluto Hacks 2025, complete with multimedia uploads and a
+                server-side PHP/MySQL date lock.
+              </p>
+
+              <footer class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>JavaScript</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>PHP</li>
+                  <li>MySQL</li>
+                  <li>Wireframing</li>
+                </ul>
+
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="https://github.com/gusir22/PlutoHacks2025" target="_blank" rel="noopener noreferrer">
+                    Code
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 05: Website Recreation -->
+          <article id="Villas-project" class="project-card" data-category="css-illustration">
+            <!-- Project image -->
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="assets/img/villas-project.png"
+                alt="Desktop and tablet mockups of the Digital Capsule Hackathon project"
+                loading="lazy"
+              >
+              <span class="project-badge">
+                05 · Design recreation &amp; Front-End Lead
+              </span>
+            </div>
+
+            <!-- Project information -->
+            <div class="project-content">
+              <div class="project-meta">
+                <p>From Canva to Code · Front-End Web Development</p>
+                <time datetime="2026">2026</time>
+              </div>
+
+              <h3 class="project-title">
+                Villas Hotel
+              </h3>
+
+              <p class="project-description">
+                A responsive hospitality website developed from a Canva design using HTML, CSS, and JavaScript. 
+                Features a mobile-first layout, CSS Grid, custom SVG assets, smooth animations, and elegant visual 
+                styling to deliver an engaging user experience across desktop and mobile devices.
+              </p>
+
+              <footer class="project-card-footer">
+                <!-- Technologies -->
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>JavaScript</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Responsiveness</li>
+                  <li>Wireframing</li>
+                </ul>
+
+                <!-- Project links -->
+                <div class="project-actions">
+                  <a href="https://github.com/Albany072001/villasproject">
+                    Code
+                    <span aria-hidden="true">↗</span>
+                  </a>
+
+                  <a href="https://albany072001.github.io/villasproject/" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
         </div>
       </section>
 
