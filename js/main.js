@@ -67,3 +67,11 @@ themeToggle.addEventListener("click", () => {
     
     setTheme(newTheme);
 });
+
+/* ===============================
+   03. PRINT BUTTON (RESUME PAGE)
+=================================== */
+
+document.querySelector("#print-resume").addEventListener("click", () => {
+    window.print();
+});
