@@ -32,3 +32,38 @@ if (menuToggle && primaryNavigation) { // Verifies elements exits //
     // Enable JavaScript-dependent navigation styles. //
     document.documentElement.classList.add("js-enabled");
 }
+
+/* ======================
+   02. DARK MODE BUTTON
+========================== */
+
+const themeToggle = document.querySelector("#theme-toggle");
+const root = document.documentElement;
+
+// Retrieve the previously selected theme
+const savedTheme = localStorage.getItem("theme");
+
+// Detect the user's system preference
+const systemTheme = window.matchMedia(
+    "(prefers-color-scheme: dark)"
+).matches ? "dark" : "light";
+
+// Apply theme
+function setTheme(theme) {
+    root.dataset.theme = theme;
+    localStorage.setItem("theme", theme);
+
+    themeToggle.setAttribute(
+        "aria-pressed",
+        String(theme === "dark")
+    )
+}
+
+setTheme(savedTheme || systemTheme);
+
+// Toggle theme
+themeToggle.addEventListener("click", () => {
+    const newTheme = root.dataset.theme === "dark" ? "light" : "dark";
+    
+    setTheme(newTheme);
+});
