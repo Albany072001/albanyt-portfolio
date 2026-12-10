@@ -25,4 +25,4 @@ The current version focuses on presenting selected projects, demonstrating desig
 ## Project Links
 
 - **Live Demo:** [View Portfolio](https://albany072001.github.io/albanyt-portfolio/)
-- **Figma Prototype:** [https://www.figma.com/make/rskwO7h5TI3KcJzGFTJQIU/Professional-Portfolio-Design?t=yb1QpiN3Em6SgOjO-20&fullscreen=1&preview-route=%2F%23resume]
+- **Figma Prototype:** [Prototype] (https://www.figma.com/make/rskwO7h5TI3KcJzGFTJQIU/Professional-Portfolio-Design?t=yb1QpiN3Em6SgOjO-20&fullscreen=1&preview-route=%2F%23resume)
