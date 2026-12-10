@@ -569,23 +569,23 @@
 ================*/
 
 @media print {
-    body * {
-      visibility: hidden !important;
-    }
+  body * {
+    visibility: hidden !important;
+  }
 
-    .resume-container,
-    .resume-container * {
-      visibility: visible !important;
-    }
+  .resume-container,
+  .resume-container * {
+    visibility: visible !important;
+  }
 
-    .resume-container {
-      position: absolute !important;
-      top: 0;
-      left: 0;
-      width: 100% !important;
-      max-width: none !important;
-      overflow: visible !important;
-      border: none !important;
-      box-shadow: none !important;
-    }
+  .resume-container {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    max-width: none !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
 }
